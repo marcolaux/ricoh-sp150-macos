@@ -1,0 +1,3121 @@
+*PPD-Adobe: "4.3"
+*FileVersion: "2.0"
+*FormatVersion: "4.3"
+*LanguageEncoding: ISOLatin1
+*LanguageVersion: English
+*Manufacturer: "RICOH"
+*PCFileName: "SP150.PPD"
+*Product: "(RICOH SP 150)"
+*PSVersion: "(3015.103) 1"
+*ShortNickName: "RICOH SP 150"
+*ModelName: "RICOH SP 150"
+*NickName: "RICOH SP 150 Native arm64 v2.0"
+*cupsFilter: "application/vnd.cups-raster 0 /Library/Printers/RICOH/Filters/rastertoricoh150"
+
+*% == Constraints (Page Size vs. Paper Type) ==
+
+
+
+
+
+
+
+
+
+
+
+
+
+*UIConstraints: *DrvDuplex DrvDuplexNoTumble *RISaveBlankSheet True
+*UIConstraints: *DrvDuplex DrvDuplexTumble *RISaveBlankSheet True
+*UIConstraints: *RISaveBlankSheet True *DrvDuplex DrvDuplexNoTumble
+*UIConstraints: *RISaveBlankSheet True *DrvDuplex DrvDuplexTumble
+
+
+
+
+
+
+
+
+
+
+*% ==== Device Capabilities ===============
+*LanguageLevel: "3"
+*Protocols: TBCP
+*1284Modes Parallel: Compat Nibble ECP
+*1284DeviceID: "MFG:RICOH;MDL:SP 150;DES:RICOH SP 150;CMD:GDI;CLS:PRINTER;"
+*End
+
+*ColorDevice:	False
+*DefaultColorSpace: Grayscale
+*VariablePaperSize: True
+*LandscapeOrientation: Plus90
+
+*TTRasterizer: Type42
+*?TTRasterizer: "
+save
+    42 /FontType resourcestatus
+    {pop pop (Type42)}{(No Type42)} ifelse = flush
+restore
+"
+*End
+*FileSystem: True
+*?FileSystem: "
+  save false
+   (%disk?%)
+   { currentdevparams dup /Writeable known
+      { /Writeable get {pop true} if }  { pop } ifelse
+    } 10 string /IODevice resourceforall
+    {(True)}{(False)} ifelse = flush
+ restore
+"
+*End
+
+*Throughput: "25"
+*Password: "()"
+*ExitServer: "
+ count 0 eq
+ { false } { true exch startjob } ifelse
+ not {
+     (WARNING: Cannot modify initial VM.) =
+     (Missing or invalid password.) =
+     (Please contact the author of this software.) = flush quit
+     } if
+"
+*End
+*Reset: "
+ count 0 eq
+ { false } { true exch startjob } ifelse
+ not {
+    (WARNING: Cannot reset printer.) =
+    (Missing or invalid password.) =
+    (Please contact the author of this software.) = flush quit
+    } if
+ systemdict /quit get exec
+ (WARNING : Printer Reset Failed.) = flush
+"
+*End
+
+*AccurateScreensSupport: True
+*SuggestedJobTimeout: "0"
+*SuggestedWaitTimeout: "300"
+*PrintPSErrors: True
+*APSupportsCustomColorMatching: true
+*APDefaultCustomColorMatchingProfile: sRGB
+*APCustomColorMatchingProfile: sRGB
+
+
+
+
+*% Paper Handling ===================
+*OpenUI *PageSize/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: Letter
+*PageSize Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*PageSize A5/A5: "<</PageSize[420 595]/ImagingBBox null>>setpagedevice"
+*PageSize A6/A6: "<</PageSize[297 420]/ImagingBBox null>>setpagedevice"
+*PageSize B5/JIS B5: "<</PageSize[516 729]/ImagingBBox null>>setpagedevice"
+*PageSize B6/JIS B6: "<</PageSize[363 516]/ImagingBBox null>>setpagedevice"
+*PageSize Executive/Executive: "<</PageSize[522 756]/ImagingBBox null>>setpagedevice"
+*PageSize 16K/16K: "<</PageSize[524 737]/ImagingBBox null>>setpagedevice"
+*%PageSize A5LEF/A5(LEF): "<</PageSize[595 420]/ImagingBBox null>>setpagedevice"
+*%PageSize B6LEF/JIS B6(LEF): "<</PageSize[516 363]/ImagingBBox null>>setpagedevice"
+*PageSize Legal/Legal: "<</PageSize [612 1008]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+*OpenUI *PageRegion/Media Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: Letter
+*PageRegion Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*PageRegion A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*PageRegion A5/A5: "<</PageSize[420 595]/ImagingBBox null>>setpagedevice"
+*PageRegion A6/A6: "<</PageSize[297 420]/ImagingBBox null>>setpagedevice"
+*PageRegion B5/JIS B5: "<</PageSize[516 729]/ImagingBBox null>>setpagedevice"
+*PageRegion B6/JIS B6: "<</PageSize[363 516]/ImagingBBox null>>setpagedevice"
+*PageRegion Executive/Executive: "<</PageSize[522 756]/ImagingBBox null>>setpagedevice"
+*PageRegion 16K/16K: "<</PageSize[524 737]/ImagingBBox null>>setpagedevice"
+*%PageRegion A5LEF/A5(LEF): "<</PageSize[595 420]/ImagingBBox null>>setpagedevice"
+*%PageRegion B6LEF/JIS B6(LEF): "<</PageSize[516 363]/ImagingBBox null>>setpagedevice"
+*PageRegion Legal/Legal: "<</PageSize [612 1008]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+*DefaultImageableArea: Letter
+*ImageableArea Letter/US Letter: "11.905511856079 11.905511856079 600.094482421875 780.094482421875"
+*ImageableArea A4/A4: "11.905511856079 11.905511856079 583.094482421875 830.094482421875"
+*ImageableArea A5/A5: "11.905511856079 11.905511856079 408.094482421875 583.094482421875"
+*ImageableArea A6/A6: "11.905511856079 11.905511856079 285.094482421875 408.094482421875"
+*ImageableArea B5/JIS B5: "11.905511856079 11.905511856079 504.094482421875 717.094482421875"
+*ImageableArea B6/JIS B6: "11.905511856079 11.905511856079 351.094482421875 504.094482421875"
+*ImageableArea Executive/Executive: "11.905511856079 11.905511856079 510.094482421875 744.094482421875"
+*ImageableArea 16K/16K: "11.905511856079 11.905511856079 512.094482421875 725.094482421875"             
+*%ImageableArea A5LEF/A5(LEF): "11.905511856079 11.905511856079 583.094482421875 408.094482421875"
+*%ImageableArea B6LEF/JIS B6(LEF): "11.905511856079 11.905511856079 504.094482421875 351.094482421875"
+*ImageableArea Legal/Legal: "11.905511856079 11.905511856079 600.094482421875 996.09448818898"
+*DefaultPaperDimension: Letter
+*PaperDimension Letter/US Letter: "612 792"
+*PaperDimension A4/A4: "595 842"
+*PaperDimension A5/A5: "420 595"
+*PaperDimension A6/A6: "297 420"
+*PaperDimension B5/JIS B5: "516 729"
+*PaperDimension B6/JIS B6: "363 516"
+*PaperDimension Executive/Executive: "522 756"
+*PaperDimension 16K/16K: "524 737"
+*%PaperDimension A5LEF/A5(LEF): "595 420"
+*%PaperDimension B6LEF/JIS B6(LEF): "516 363"
+*PaperDimension Legal/Legal: "612 1008"
+*MaxMediaWidth: "612.283508300781"
+*MaxMediaHeight: "1152"
+*HWMargins: 11.905511856079 11.905511856079 11.905511856079 11.905511856079
+*CustomPageSize True: "pop pop pop <</PageSize[5 -2 roll]/ImagingBBox null>>setpagedevice"
+*ParamCustomPageSize Width: 1 points 216 612.283508300781
+*ParamCustomPageSize Height: 2 points 328.818908691406 1008
+*ParamCustomPageSize WidthOffset: 3 points 0 0
+*ParamCustomPageSize HeightOffset: 4 points 0 0
+*ParamCustomPageSize Orientation: 5 int 0 0
+
+
+*LeadingEdge Short: ""
+*DefaultLeadingEdge: Short
+
+
+
+
+
+*OpenGroup: Graphics/Detailed Settings
+*% OutputMode Information ===================
+
+
+*AccurateScreensSupport: True
+*OpenUI *DrvResolution/Image Quality: PickOne
+*OrderDependency: 20 AnySetup *DrvResolution
+*DefaultDrvResolution: 600dpi
+*DrvResolution 600dpi/600DPI: "<</HWResolution [600 600]>>setpagedevice"
+*DrvResolution 1200dpi/1200DPI: "<</HWResolution [1200 600]>>setpagedevice"
+*CloseUI: *DrvResolution
+
+*AccurateScreensSupport: True
+*OpenUI *ColorModel/Output Color: PickOne
+*OrderDependency: 30 AnySetup *ColorModel
+*DefaultColorModel: Gray
+*ColorModel Gray/Black: "<</cupsBitsPerPixel 8/cupsBitsPerColor 8/cupsColorSpace 0/NegativePrint true>>setpagedevice"
+*CloseUI: *ColorModel
+
+
+
+*% Image Rotation ===============
+*OpenUI *ImageRotation/Image Rotation: Boolean
+*OrderDependency: 15.0 AnySetup *ImageRotation
+*DefaultImageRotation: False
+*ImageRotation False/Off: "<</ImageRotation false >>setpagedevice"
+*ImageRotation True/On: "<</ImageRotation true >>setpagedevice"
+*CloseUI: *ImageRotation
+*% Toner Mode ===============
+*OpenUI *TonerMode/Toner Saving Mode: PickOne
+*OrderDependency: 15.0 AnySetup *TonerMode
+*DefaultTonerMode: 0
+*TonerMode 1/On: ""
+*TonerMode 0/Off: ""
+*CloseUI: *TonerMode
+
+
+*ColorKeyWords: "StpBrightness"
+*OpenUI *StpBrightness/Brightness: PickOne
+*OrderDependency: 41.0 AnySetup *StpBrightness
+*DefaultStpBrightness: 0
+*StpBrightness -100: "<</StpBrightness>>setpagedevice"
+*StpBrightness -80: "<</StpBrightness>>setpagedevice"
+*StpBrightness -60: "<</StpBrightness>>setpagedevice"
+*StpBrightness -40: "<</StpBrightness>>setpagedevice"
+*StpBrightness -20: "<</StpBrightness>>setpagedevice"
+*StpBrightness 0: "<</StpBrightness>>setpagedevice"
+*StpBrightness 20: "<</StpBrightness>>setpagedevice"
+*StpBrightness 40: "<</StpBrightness>>setpagedevice"
+*StpBrightness 60: "<</StpBrightness>>setpagedevice"
+*StpBrightness 80: "<</StpBrightness>>setpagedevice"
+*StpBrightness 100: "<</StpBrightness>>setpagedevice"
+*CloseUI: *StpBrightness
+*CloseGroup: Graphics
+
+
+
+
+*OpenGroup: ColorBalanceGroup/Color Balance
+
+
+*OpenUI *RIColorDensityBlackLow/Low Density (K): PickOne
+*OrderDependency: 50.0 AnySetup *RIColorDensityBlackLow
+*DefaultRIColorDensityBlackLow: 0
+*RIColorDensityBlackLow 3/Darker (+3): "/Black/Low 3/Custom/ProcSet"
+*RIColorDensityBlackLow 2/Darker (+2): "/Black/Low 2/Custom/ProcSet"
+*RIColorDensityBlackLow 1/Darker (+1): "/Black/Low 1/Custom/ProcSet"
+*RIColorDensityBlackLow 0/Normal (0): "/Black/Low 0/Custom/ProcSet"
+*RIColorDensityBlackLow -1/Lighter (-1): "/Black/Low -1/Custom/ProcSet"
+*RIColorDensityBlackLow -2/Lighter (-2): "/Black/Low -2/Custom/ProcSet"
+*RIColorDensityBlackLow -3/Lighter (-3): "/Black/Low -3/Custom/ProcSet"
+*CloseUI: *RIColorDensityBlackLow
+
+*OpenUI *RIColorDensityBlackMid/Medium Density (K): PickOne
+*OrderDependency: 51.0 AnySetup *RIColorDensityBlackMid
+*DefaultRIColorDensityBlackMid: 0
+*RIColorDensityBlackMid 3/Darker (+3): "/Black/Middle 3/Custom/ProcSet"
+*RIColorDensityBlackMid 2/Darker (+2): "/Black/Middle 2/Custom/ProcSet"
+*RIColorDensityBlackMid 1/Darker (+1): "/Black/Middle 1/Custom/ProcSet"
+*RIColorDensityBlackMid 0/Normal (0): "/Black/Middle 0/Custom/ProcSet"
+*RIColorDensityBlackMid -1/Lighter (-1): "/Black/Middle -1/Custom/ProcSet"
+*RIColorDensityBlackMid -2/Lighter (-2): "/Black/Middle -2/Custom/ProcSet"
+*RIColorDensityBlackMid -3/Lighter (-3): "/Black/Middle -3/Custom/ProcSet"
+*CloseUI: *RIColorDensityBlackMid
+
+*OpenUI *RIColorDensityBlackHigh/High Density (K): PickOne
+*OrderDependency: 52.0 AnySetup *RIColorDensityBlackHigh
+*DefaultRIColorDensityBlackHigh: 0
+*RIColorDensityBlackHigh 3/Darker (+3): "/Black/High 3/Custom/ProcSet"
+*RIColorDensityBlackHigh 2/Darker (+2): "/Black/High 2/Custom/ProcSet"
+*RIColorDensityBlackHigh 1/Darker (+1): "/Black/High 1/Custom/ProcSet"
+*RIColorDensityBlackHigh 0/Normal (0): "/Black/High 0/Custom/ProcSet"
+*RIColorDensityBlackHigh -1/Lighter (-1): "/Black/High -1/Custom/ProcSet"
+*RIColorDensityBlackHigh -2/Lighter (-2): "/Black/High -2/Custom/ProcSet"
+*RIColorDensityBlackHigh -3/Lighter (-3): "/Black/High -3/Custom/ProcSet"
+*CloseUI: *RIColorDensityBlackHigh
+*CloseGroup: ColorBalanceGroup
+
+*OpenGroup: AdvancedMedia/Paper Handling
+*% Collate ===============
+*OpenUI *Collate/Collated: Boolean
+*OrderDependency: 15.0 AnySetup *Collate
+*DefaultCollate: False
+*Collate False/Off: "<</Collate false >>setpagedevice"
+*Collate True/On: "<</Collate true >>setpagedevice"
+*CloseUI: *Collate
+
+
+*% MediaType ===============
+*OpenUI *MediaType/Paper Type: PickOne
+*OrderDependency: 10 AnySetup *MediaType
+*DefaultMediaType: Plain
+*MediaType Plain/Plain:	"<</MediaType(Plain)/cupsMediaType 0>>setpagedevice"
+*MediaType Recycled/Recycled:	"<</MediaType(Recycled)/cupsMediaType 1>>setpagedevice"
+*MediaType PlainThick/Plain Thick:	"<</MediaType(Plain Thick)/cupsMediaType 2>>setpagedevice"
+*MediaType PlainThin/Plain Thin: "<</MediaType(Plain Thin)/cupsMediaType 3>>setpagedevice"
+*CloseUI: *MediaType
+
+*OpenUI *DrvDuplex/Duplex: PickOne
+*OrderDependency: 10 AnySetup *DrvDuplex
+*DefaultDrvDuplex: None
+*DrvDuplex None/1 Sided Print: ""
+*DrvDuplex DrvDuplexNoTumble/Flip on Long Edge: "<</DrvDuplex true /Tumble false>>setpagedevice"
+*DrvDuplex DrvDuplexTumble/Flip on Short Edge: "<</DrvDuplex true /Tumble true>>setpagedevice"
+*CloseUI: *DrvDuplex
+
+
+*CloseGroup: AdvancedMedia
+
+*OpenGroup: PrinterFunction/Printer Specific Options
+*% Color Control ===============
+*OpenUI *RISaveBlankSheet/Skip Blank Pages: Boolean
+*OrderDependency: 40.0 AnySetup *RISaveBlankSheet
+*DefaultRISaveBlankSheet: False
+*RISaveBlankSheet False/Off: "<</RISaveBlankSheet false >>setpagedevice"
+*RISaveBlankSheet True/On: "<</RISaveBlankSheet true >>setpagedevice"
+*CloseUI: *RISaveBlankSheet
+*CloseGroup: PrinterFunction
+
+*% Input Sources (format: %%[ status: <stat>; source: <one of these> ]%% )
+*Source: "USB"
+*Source: "EtherTalk"
+
+
+
+*cupsLanguages: "zh_CN de ru es fr pt_BR ja zh_TW it da nl nb no sv tr pt pl cs hu el fi ca ar bn hi id th ur vi"
+
+*% === Simplified Chinese ===
+*zh_CN.Translation PageSize/纸张尺寸: ""
+*zh_CN.PageSize A4/A4: ""
+*zh_CN.PageSize A5/A5: ""
+*zh_CN.PageSize A6/A6: ""
+*zh_CN.PageSize B5/JIS B5: ""
+*zh_CN.PageSize B6/JIS B6: ""
+*zh_CN.PageSize Letter/US Letter: ""
+*zh_CN.PageSize Executive/Executive: ""
+*zh_CN.PageSize 16K/16K: ""
+*zh_CN.PageSize Legal/Legal: ""
+
+
+*zh_CN.Translation PageRegion/纸张尺寸: ""
+*zh_CN.PageRegion A4/A4: ""
+*zh_CN.PageRegion A5/A5: ""
+*zh_CN.PageRegion A6/A6: ""
+*zh_CN.PageRegion B5/JIS B5: ""
+*zh_CN.PageRegion B6/JIS B6: ""
+*zh_CN.PageRegion Letter/US Letter: ""
+*zh_CN.PageRegion Executive/Executive: ""
+*zh_CN.PageRegion 16K/16K: ""
+*zh_CN.PageRegion Legal/Legal: ""
+
+*zh_CN.Translation Graphics/详细设定: ""
+*zh_CN.Translation ColorModel/色彩模式: ""
+*zh_CN.ColorModel Gray/黑白: ""
+
+
+*zh_CN.Translation DrvResolution/图像质量: ""
+*zh_CN.DrvResolution 600dpi/600DPI: ""
+*zh_CN.DrvResolution 1200dpi/1200DPI: ""
+
+*zh_CN.Translation DrvDuplex/双面打印: ""
+*zh_CN.DrvDuplex None/单面打印: ""
+*zh_CN.DrvDuplex DrvDuplexNoTumble/长边翻页: ""
+*zh_CN.DrvDuplex DrvDuplexTumble/短边翻页: ""
+
+
+*zh_CN.Translation StpBrightness/亮度: ""
+
+*zh_CN.Translation TonerMode/省墨模式: ""
+*zh_CN.TonerMode 0/关: ""
+*zh_CN.TonerMode 1/开: ""
+
+
+*zh_CN.Translation ImageRotation/图像旋转: ""
+*zh_CN.ImageRotation False/关: ""
+*zh_CN.ImageRotation True/开: ""
+
+
+*zh_CN.Translation ColorBalanceGroup/色彩平衡: ""
+*zh_CN.Translation RIColorDensityBlackLow/低浓度(K): ""
+*zh_CN.RIColorDensityBlackLow 3/暗色 (+3): ""
+*zh_CN.RIColorDensityBlackLow 2/暗色 (+2): ""
+*zh_CN.RIColorDensityBlackLow 1/暗色 (+1): ""
+*zh_CN.RIColorDensityBlackLow 0/正常 (0): ""
+*zh_CN.RIColorDensityBlackLow -1/明亮 (-1): ""
+*zh_CN.RIColorDensityBlackLow -2/明亮 (-2): ""
+*zh_CN.RIColorDensityBlackLow -3/明亮 (-3): ""
+*zh_CN.Translation RIColorDensityBlackMid/中等浓度(K): ""
+*zh_CN.RIColorDensityBlackMid 3/暗色 (+3): ""
+*zh_CN.RIColorDensityBlackMid 2/暗色 (+2): ""
+*zh_CN.RIColorDensityBlackMid 1/暗色 (+1): ""
+*zh_CN.RIColorDensityBlackMid 0/正常 (0): ""
+*zh_CN.RIColorDensityBlackMid -1/明亮 (-1): ""
+*zh_CN.RIColorDensityBlackMid -2/明亮 (-2): ""
+*zh_CN.RIColorDensityBlackMid -3/明亮 (-3): ""
+*zh_CN.Translation RIColorDensityBlackHigh/高浓度(K): ""
+*zh_CN.RIColorDensityBlackHigh 3/暗色 (+3): ""
+*zh_CN.RIColorDensityBlackHigh 2/暗色 (+2): ""
+*zh_CN.RIColorDensityBlackHigh 1/暗色 (+1): ""
+*zh_CN.RIColorDensityBlackHigh 0/正常 (0): ""
+*zh_CN.RIColorDensityBlackHigh -1/明亮 (-1): ""
+*zh_CN.RIColorDensityBlackHigh -2/明亮 (-2): ""
+*zh_CN.RIColorDensityBlackHigh -3/明亮 (-3): ""
+
+*zh_CN.Translation AdvancedMedia/纸张处理: ""
+*zh_CN.Translation Collate/逐份打印: ""
+*zh_CN.Collate False/关: ""
+*zh_CN.Collate True/开: ""
+
+*zh_CN.Translation MediaType/纸张类型: ""
+*zh_CN.MediaType Plain/普通纸: ""
+*zh_CN.MediaType PlainThick/普通厚纸: ""
+*zh_CN.MediaType PlainThin/普通薄纸: ""
+*zh_CN.MediaType Label/标签: ""
+*zh_CN.MediaType Recycled/再生纸: ""
+
+
+*zh_CN.Translation PrinterFunction/打印机特定选项: ""
+*zh_CN.Translation RIsaveBlankSheet/跳过空白页: ""
+*zh_CN.RIsaveBlankSheet False/关: ""
+*zh_CN.RIsaveBlankSheet True/开: ""
+
+
+
+
+
+*% === DE ===
+
+*de.Translation PageSize/Papiergröße: ""
+*de.PageSize A4/A4: ""
+*de.PageSize A5/A5: ""
+*de.PageSize A6/A6: ""
+*de.PageSize B5/JIS B5: ""
+*de.PageSize B6/JIS B6: ""
+*de.PageSize Letter/US Letter: ""
+*de.PageSize Executive/Executive: ""
+*de.PageSize 16K/16K: ""
+*de.PageSize Legal/Legal: ""
+
+
+*de.Translation PageRegion/Papiergröße: ""
+*de.PageRegion A4/A4: ""
+*de.PageRegion A5/A5: ""
+*de.PageRegion A6/A6: ""
+*de.PageRegion B5/JIS B5: ""
+*de.PageRegion B6/JIS B6: ""
+*de.PageRegion Letter/US Letter: ""
+*de.PageRegion Executive/Executive: ""
+*de.PageRegion 16K/16K: ""
+*de.PageRegion Legal/Legal: ""
+
+*de.Translation Graphics/Detaillierte Einstellungen: ""
+*de.Translation ColorModel/Ausgabefarbe: ""
+*de.ColorModel Gray/Schwarz: ""
+
+
+*de.Translation DrvResolution/Bildqualität: ""
+*de.DrvResolution 600dpi/600DPI: ""
+*de.DrvResolution 1200dpi/1200DPI: ""
+
+*de.Translation DrvDuplex/Duplex: ""
+*de.DrvDuplex None/1-seitiger Druck: ""
+*de.DrvDuplex DrvDuplexNoTumble/An langer Kante spiegeln: ""
+*de.DrvDuplex DrvDuplexTumble/An kurzer Kante spiegeln: ""
+
+
+*de.Translation StpBrightness/Helligkeit: ""
+
+*de.Translation TonerMode/Toner-Sparmodus: ""
+*de.TonerMode 0/Aus: ""
+*de.TonerMode 1/Ein: ""
+
+
+*de.Translation ImageRotation/Bilddrehung: ""
+*de.ImageRotation False/Aus: ""
+*de.ImageRotation True/Ein: ""
+
+
+*de.Translation ColorBalanceGroup/Farbausgleich: ""
+*de.Translation RIColorDensityBlackLow/Geringe Dichte (K): ""
+*de.RIColorDensityBlackLow 3/Dunkler (+3): ""
+*de.RIColorDensityBlackLow 2/Dunkler (+2): ""
+*de.RIColorDensityBlackLow 1/Dunkler (+1): ""
+*de.RIColorDensityBlackLow 0/Normal (0): ""
+*de.RIColorDensityBlackLow -1/Heller (-1): ""
+*de.RIColorDensityBlackLow -2/Heller (-2): ""
+*de.RIColorDensityBlackLow -3/Heller (-3): ""
+*de.Translation RIColorDensityBlackMid/Mittlere Dichte (K): ""
+*de.RIColorDensityBlackMid 3/Dunkler (+3): ""
+*de.RIColorDensityBlackMid 2/Dunkler (+2): ""
+*de.RIColorDensityBlackMid 1/Dunkler (+1): ""
+*de.RIColorDensityBlackMid 0/Normal (0): ""
+*de.RIColorDensityBlackMid -1/Heller (-1): ""
+*de.RIColorDensityBlackMid -2/Heller (-2): ""
+*de.RIColorDensityBlackMid -3/Heller (-3): ""
+*de.Translation RIColorDensityBlackHigh/Hohe Dichte (K): ""
+*de.RIColorDensityBlackHigh 3/Dunkler (+3): ""
+*de.RIColorDensityBlackHigh 2/Dunkler (+2): ""
+*de.RIColorDensityBlackHigh 1/Dunkler (+1): ""
+*de.RIColorDensityBlackHigh 0/Normal (0): ""
+*de.RIColorDensityBlackHigh -1/Heller (-1): ""
+*de.RIColorDensityBlackHigh -2/Heller (-2): ""
+*de.RIColorDensityBlackHigh -3/Heller (-3): ""
+
+*de.Translation AdvancedMedia/Papierbearbeitung: ""
+*de.Translation Collate/Sortiert: ""
+*de.Collate False/Aus: ""
+*de.Collate True/Ein: ""
+
+*de.Translation MediaType/Papierart: ""
+*de.MediaType Plain/Glatt: ""
+*de.MediaType PlainThick/Glatt dick: ""
+*de.MediaType PlainThin/Glatt dünn: ""
+*de.MediaType Label/Etiketten: ""
+*de.MediaType Recycled/Recycelt: ""
+
+
+*de.Translation PrinterFunction/Druckerspezifische Optionen: ""
+*de.Translation RIsaveBlankSheet/Leer Seiten überspringen: ""
+*de.RIsaveBlankSheet False/Aus: ""
+*de.RIsaveBlankSheet True/Ein: ""
+
+
+
+*% === RU ===
+
+*ru.Translation PageSize/Размер бумаги: ""
+*ru.PageSize A4/A4: ""
+*ru.PageSize A5/A5: ""
+*ru.PageSize A6/A6: ""
+*ru.PageSize B5/JIS B5: ""
+*ru.PageSize B6/JIS B6: ""
+*ru.PageSize Letter/US Letter: ""
+*ru.PageSize Executive/Executive: ""
+*ru.PageSize 16K/16K: ""
+*ru.PageSize Legal/Legal: ""
+
+
+*ru.Translation PageRegion/Размер бумаги: ""
+*ru.PageRegion A4/A4: ""
+*ru.PageRegion A5/A5: ""
+*ru.PageRegion A6/A6: ""
+*ru.PageRegion B5/JIS B5: ""
+*ru.PageRegion B6/JIS B6: ""
+*ru.PageRegion Letter/US Letter: ""
+*ru.PageRegion Executive/Executive: ""
+*ru.PageRegion 16K/16K: ""
+*ru.PageRegion Legal/Legal: ""
+
+*ru.Translation Graphics/Подробные настройки: ""
+*ru.Translation ColorModel/Цвет отпечатка: ""
+*ru.ColorModel Gray/Черный: ""
+
+
+*ru.Translation DrvResolution/Качество изображения: ""
+*ru.DrvResolution 600dpi/600 т/д: ""
+*ru.DrvResolution 1200dpi/1200 т/д: ""
+
+*ru.Translation DrvDuplex/Двухсторонняя печать: ""
+*ru.DrvDuplex None/Односторонняя печать: ""
+*ru.DrvDuplex DrvDuplexNoTumble/Поворачивать по длинному краю: ""
+*ru.DrvDuplex DrvDuplexTumble/Поворачивать по короткому краю: ""
+
+
+*ru.Translation StpBrightness/Яркость: ""
+
+*ru.Translation TonerMode/Режим экономии тонера: ""
+*ru.TonerMode 0/Выкл.: ""
+*ru.TonerMode 1/Вкл.: ""
+
+
+*ru.Translation ImageRotation/Поворот изображения: ""
+*ru.ImageRotation False/Выкл.: ""
+*ru.ImageRotation True/Вкл.: ""
+
+
+*ru.Translation ColorBalanceGroup/Цветовой баланс: ""
+*ru.Translation RIColorDensityBlackLow/Низкая плотность (K): ""
+*ru.RIColorDensityBlackLow 3/Темнее (+3): ""
+*ru.RIColorDensityBlackLow 2/Темнее (+2): ""
+*ru.RIColorDensityBlackLow 1/Темнее (+1): ""
+*ru.RIColorDensityBlackLow 0/Обычный (0): ""
+*ru.RIColorDensityBlackLow -1/Светлее (-1): ""
+*ru.RIColorDensityBlackLow -2/Светлее (-2): ""
+*ru.RIColorDensityBlackLow -3/Светлее (-3): ""
+*ru.Translation RIColorDensityBlackMid/Средняя плотность (K): ""
+*ru.RIColorDensityBlackMid 3/Темнее (+3): ""
+*ru.RIColorDensityBlackMid 2/Темнее (+2): ""
+*ru.RIColorDensityBlackMid 1/Темнее (+1): ""
+*ru.RIColorDensityBlackMid 0/Обычный (0): ""
+*ru.RIColorDensityBlackMid -1/Светлее (-1): ""
+*ru.RIColorDensityBlackMid -2/Светлее (-2): ""
+*ru.RIColorDensityBlackMid -3/Светлее (-3): ""
+*ru.Translation RIColorDensityBlackHigh/Высокая плотность (K): ""
+*ru.RIColorDensityBlackHigh 3/Темнее (+3): ""
+*ru.RIColorDensityBlackHigh 2/Темнее (+2): ""
+*ru.RIColorDensityBlackHigh 1/Темнее (+1): ""
+*ru.RIColorDensityBlackHigh 0/Обычный (0): ""
+*ru.RIColorDensityBlackHigh -1/Светлее (-1): ""
+*ru.RIColorDensityBlackHigh -2/Светлее (-2): ""
+*ru.RIColorDensityBlackHigh -3/Светлее (-3): ""
+
+*ru.Translation AdvancedMedia/Управление бумагой: ""
+*ru.Translation Collate/Разобрать по копиям: ""
+*ru.Collate False/Выкл.: ""
+*ru.Collate True/Вкл.: ""
+
+*ru.Translation MediaType/Тип бумаги: ""
+*ru.MediaType Plain/Обычная: ""
+*ru.MediaType PlainThick/Обычная толстая: ""
+*ru.MediaType PlainThin/Обычная тонкая: ""
+*ru.MediaType Label/Этикетка: ""
+*ru.MediaType Recycled/Переработанная: ""
+
+
+*ru.Translation PrinterFunction/Параметры принтера: ""
+*ru.Translation RIsaveBlankSheet/Пропускать пустые страницы: ""
+*ru.RIsaveBlankSheet False/Выкл.: ""
+*ru.RIsaveBlankSheet True/Вкл.: ""
+
+*% === ES ===
+
+*es.Translation PageSize/Tamaño de papel: ""
+*es.PageSize A4/A4: ""
+*es.PageSize A5/A5: ""
+*es.PageSize A6/A6: ""
+*es.PageSize B5/JIS B5: ""
+*es.PageSize B6/JIS B6: ""
+*es.PageSize Letter/Carta de EE. UU.: ""
+*es.PageSize Executive/Ejecutivo: ""
+*es.PageSize 16K/16K: ""
+*es.PageSize Legal/Legal: ""
+
+
+*es.Translation PageRegion/Tamaño del papel: ""
+*es.PageRegion A4/A4: ""
+*es.PageRegion A5/A5: ""
+*es.PageRegion A6/A6: ""
+*es.PageRegion B5/JIS B5: ""
+*es.PageRegion B6/JIS B6: ""
+*es.PageRegion Letter/Carta de EE. UU.: ""
+*es.PageRegion Executive/Ejecutivo: ""
+*es.PageRegion 16K/16K: ""
+*es.PageRegion Legal/Legal: ""
+
+*es.Translation Graphics/Configuración detallada: ""
+*es.Translation ColorModel/Color de salida: ""
+*es.ColorModel Gray/Negro: ""
+
+
+*es.Translation DrvResolution/Calidad de la imagen: ""
+*es.DrvResolution 600dpi/600DPI: ""
+*es.DrvResolution 1200dpi/1200DPI: ""
+
+*es.Translation DrvDuplex/Dúplex: ""
+*es.DrvDuplex None/Impresión de 1 lado: ""
+*es.DrvDuplex DrvDuplexNoTumble/Invertir en el borde largo: ""
+*es.DrvDuplex DrvDuplexTumble/Invertir en el borde corto: ""
+
+
+*es.Translation StpBrightness/Brillo: ""
+
+*es.Translation TonerMode/Modo de ahorro de tóner: ""
+*es.TonerMode 0/Desactivado: ""
+*es.TonerMode 1/Activado: ""
+
+
+*es.Translation ImageRotation/Rotación de la imagen: ""
+*es.ImageRotation False/Desactivado: ""
+*es.ImageRotation True/Activado: ""
+
+
+*es.Translation ColorBalanceGroup/Balance de color: ""
+*es.Translation RIColorDensityBlackLow/Densidad baja (K): ""
+*es.RIColorDensityBlackLow 3/Más oscuro (+3): ""
+*es.RIColorDensityBlackLow 2/Más oscuro (+2): ""
+*es.RIColorDensityBlackLow 1/Más oscuro (+1): ""
+*es.RIColorDensityBlackLow 0/Normal (0): ""
+*es.RIColorDensityBlackLow -1/Más claro (-1): ""
+*es.RIColorDensityBlackLow -2/Más claro (-2): ""
+*es.RIColorDensityBlackLow -3/Más claro (-3): ""
+*es.Translation RIColorDensityBlackMid/Densidad intermedia (K): ""
+*es.RIColorDensityBlackMid 3/Más oscuro (+3): ""
+*es.RIColorDensityBlackMid 2/Más oscuro (+2): ""
+*es.RIColorDensityBlackMid 1/Más oscuro (+1): ""
+*es.RIColorDensityBlackMid 0/Normal (0): ""
+*es.RIColorDensityBlackMid -1/Más claro (-1): ""
+*es.RIColorDensityBlackMid -2/Más claro (-2): ""
+*es.RIColorDensityBlackMid -3/Más claro (-3): ""
+*es.Translation RIColorDensityBlackHigh/Densidad alta (K): ""
+*es.RIColorDensityBlackHigh 3/Más oscuro (+3): ""
+*es.RIColorDensityBlackHigh 2/Más oscuro (+2): ""
+*es.RIColorDensityBlackHigh 1/Más oscuro (+1): ""
+*es.RIColorDensityBlackHigh 0/Normal (0): ""
+*es.RIColorDensityBlackHigh -1/Más claro (-1): ""
+*es.RIColorDensityBlackHigh -2/Más claro (-2): ""
+*es.RIColorDensityBlackHigh -3/Más claro (-3): ""
+
+*es.Translation AdvancedMedia/Manipulación en papel: ""
+*es.Translation Collate/Intercalado: ""
+*es.Collate False/Desactivado: ""
+*es.Collate True/Activado: ""
+
+*es.Translation MediaType/Tipo de papel: ""
+*es.MediaType Plain/Normal: ""
+*es.MediaType PlainThick/Grueso normal: ""
+*es.MediaType PlainThin/Fino normal: ""
+*es.MediaType Label/Etiqueta: ""
+*es.MediaType Recycled/Reciclado: ""
+
+
+*es.Translation PrinterFunction/Opciones específicas de la impresora: ""
+*es.Translation RIsaveBlankSheet/Omitir páginas en blanco: ""
+*es.RIsaveBlankSheet False/Desactivado: ""
+*es.RIsaveBlankSheet True/Activado: ""
+
+*% === FR ===
+
+*fr.Translation PageSize/Format du papier: ""
+*fr.PageSize A4/A4: ""
+*fr.PageSize A5/A5: ""
+*fr.PageSize A6/A6: ""
+*fr.PageSize B5/JIS B5: ""
+*fr.PageSize B6/JIS B6: ""
+*fr.PageSize Letter/Lettre US: ""
+*fr.PageSize Executive/Executive: ""
+*fr.PageSize 16K/16K: ""
+*fr.PageSize Legal/Legal: ""
+
+
+*fr.Translation PageRegion/Format du papier: ""
+*fr.PageRegion A4/A4: ""
+*fr.PageRegion A5/A5: ""
+*fr.PageRegion A6/A6: ""
+*fr.PageRegion B5/JIS B5: ""
+*fr.PageRegion B6/JIS B6: ""
+*fr.PageRegion Letter/Lettre US: ""
+*fr.PageRegion Executive/Executive: ""
+*fr.PageRegion 16K/16K: ""
+*fr.PageRegion Legal/Legal: ""
+
+*fr.Translation Graphics/Paramètres détaillés: ""
+*fr.Translation ColorModel/Couleur de sortie: ""
+*fr.ColorModel Gray/Noir: ""
+
+
+*fr.Translation DrvResolution/Qualité de l'image: ""
+*fr.DrvResolution 600dpi/600 PPP: ""
+*fr.DrvResolution 1200dpi/1200 PPP: ""
+
+*fr.Translation DrvDuplex/Recto verso: ""
+*fr.DrvDuplex None/Impression recto: ""
+*fr.DrvDuplex DrvDuplexNoTumble/Plier sur le grand bord: ""
+*fr.DrvDuplex DrvDuplexTumble/Plier sur le petit bord: ""
+
+
+*fr.Translation StpBrightness/Luminosité: ""
+
+*fr.Translation TonerMode/Mode d'économie de toner: ""
+*fr.TonerMode 0/Arrêt: ""
+*fr.TonerMode 1/Marche: ""
+
+
+*fr.Translation ImageRotation/Rotation de l'image: ""
+*fr.ImageRotation False/Arrêt: ""
+*fr.ImageRotation True/Marche: ""
+
+
+*fr.Translation ColorBalanceGroup/Balance des couleurs: ""
+*fr.Translation RIColorDensityBlackLow/Faible densité (K): ""
+*fr.RIColorDensityBlackLow 3/Plus sombre (+3): ""
+*fr.RIColorDensityBlackLow 2/Plus sombre (+2): ""
+*fr.RIColorDensityBlackLow 1/Plus sombre (+1): ""
+*fr.RIColorDensityBlackLow 0/Normal (0): ""
+*fr.RIColorDensityBlackLow -1/Plus clair (-1): ""
+*fr.RIColorDensityBlackLow -2/Plus clair (-2): ""
+*fr.RIColorDensityBlackLow -3/Plus clair (-3): ""
+*fr.Translation RIColorDensityBlackMid/Densité moyenne (K): ""
+*fr.RIColorDensityBlackMid 3/Plus sombre (+3): ""
+*fr.RIColorDensityBlackMid 2/Plus sombre (+2): ""
+*fr.RIColorDensityBlackMid 1/Plus sombre (+1): ""
+*fr.RIColorDensityBlackMid 0/Normal (0): ""
+*fr.RIColorDensityBlackMid -1/Plus clair (-1): ""
+*fr.RIColorDensityBlackMid -2/Plus clair (-2): ""
+*fr.RIColorDensityBlackMid -3/Plus clair (-3): ""
+*fr.Translation RIColorDensityBlackHigh/Densité élevée (K): ""
+*fr.RIColorDensityBlackHigh 3/Plus sombre (+3): ""
+*fr.RIColorDensityBlackHigh 2/Plus sombre (+2): ""
+*fr.RIColorDensityBlackHigh 1/Plus sombre (+1): ""
+*fr.RIColorDensityBlackHigh 0/Normal (0): ""
+*fr.RIColorDensityBlackHigh -1/Plus clair (-1): ""
+*fr.RIColorDensityBlackHigh -2/Plus clair (-2): ""
+*fr.RIColorDensityBlackHigh -3/Plus clair (-3): ""
+
+*fr.Translation AdvancedMedia/Gestion du papier: ""
+*fr.Translation Collate/Collationné: ""
+*fr.Collate False/Arrêt: ""
+*fr.Collate True/Marche: ""
+
+*fr.Translation MediaType/Type de papier: ""
+*fr.MediaType Plain/Ordinaire: ""
+*fr.MediaType PlainThick/Ordinaire épais: ""
+*fr.MediaType PlainThin/Ordinaire mince: ""
+*fr.MediaType Label/Étiquette: ""
+*fr.MediaType Recycled/Recyclé: ""
+
+
+*fr.Translation PrinterFunction/Options propres à l'imprimante: ""
+*fr.Translation RIsaveBlankSheet/Ignorer les pages blanches: ""
+*fr.RIsaveBlankSheet False/Arrêt: ""
+*fr.RIsaveBlankSheet True/Marche: ""
+
+*% === pt_BR ===
+
+*pt_BR.Translation PageSize/Tamanho do papel: ""
+*pt_BR.PageSize A4/A4: ""
+*pt_BR.PageSize A5/A5: ""
+*pt_BR.PageSize A6/A6: ""
+*pt_BR.PageSize B5/JIS B5: ""
+*pt_BR.PageSize B6/JIS B6: ""
+*pt_BR.PageSize Letter/Carta US: ""
+*pt_BR.PageSize Executive/Executivo: ""
+*pt_BR.PageSize 16K/16K: ""
+*pt_BR.PageSize Legal/Legal: ""
+
+
+*pt_BR.Translation PageRegion/Tamanho do papel: ""
+*pt_BR.PageRegion A4/A4: ""
+*pt_BR.PageRegion A5/A5: ""
+*pt_BR.PageRegion A6/A6: ""
+*pt_BR.PageRegion B5/JIS B5: ""
+*pt_BR.PageRegion B6/JIS B6: ""
+*pt_BR.PageRegion Letter/Carta US: ""
+*pt_BR.PageRegion Executive/Executivo: ""
+*pt_BR.PageRegion 16K/16K: ""
+*pt_BR.PageRegion Legal/Legal: ""
+
+*pt_BR.Translation Graphics/Configurações detalhadas: ""
+*pt_BR.Translation ColorModel/Cor da saída: ""
+*pt_BR.ColorModel Gray/Preto: ""
+
+
+*pt_BR.Translation DrvResolution/Qualidade de imagem: ""
+*pt_BR.DrvResolution 600dpi/600DPI: ""
+*pt_BR.DrvResolution 1200dpi/1200DPI: ""
+
+*pt_BR.Translation DrvDuplex/Duplex: ""
+*pt_BR.DrvDuplex None/Impressão lateral 1: ""
+*pt_BR.DrvDuplex DrvDuplexNoTumble/Virar na borda longa: ""
+*pt_BR.DrvDuplex DrvDuplexTumble/Virar na borda curta: ""
+
+
+*pt_BR.Translation StpBrightness/Brilho: ""
+
+*pt_BR.Translation TonerMode/Modo de economia de toner: ""
+*pt_BR.TonerMode 0/Desligado: ""
+*pt_BR.TonerMode 1/Ligado: ""
+
+
+*pt_BR.Translation ImageRotation/Rotação de imagem: ""
+*pt_BR.ImageRotation False/Desligado: ""
+*pt_BR.ImageRotation True/Ligado: ""
+
+
+*pt_BR.Translation ColorBalanceGroup/Controle de cor: ""
+*pt_BR.Translation RIColorDensityBlackLow/Baixa densidade (K): ""
+*pt_BR.RIColorDensityBlackLow 3/Mais escuro (+3): ""
+*pt_BR.RIColorDensityBlackLow 2/Mais escuro (+2): ""
+*pt_BR.RIColorDensityBlackLow 1/Mais escuro (+1): ""
+*pt_BR.RIColorDensityBlackLow 0/Normal (0): ""
+*pt_BR.RIColorDensityBlackLow -1/Mais claro (-1): ""
+*pt_BR.RIColorDensityBlackLow -2/Mais claro (-2): ""
+*pt_BR.RIColorDensityBlackLow -3/Mais claro (-3): ""
+*pt_BR.Translation RIColorDensityBlackMid/Média densidade (K): ""
+*pt_BR.RIColorDensityBlackMid 3/Mais escuro (+3): ""
+*pt_BR.RIColorDensityBlackMid 2/Mais escuro (+2): ""
+*pt_BR.RIColorDensityBlackMid 1/Mais escuro (+1): ""
+*pt_BR.RIColorDensityBlackMid 0/Normal (0): ""
+*pt_BR.RIColorDensityBlackMid -1/Mais claro (-1): ""
+*pt_BR.RIColorDensityBlackMid -2/Mais claro (-2): ""
+*pt_BR.RIColorDensityBlackMid -3/Mais claro (-3): ""
+*pt_BR.Translation RIColorDensityBlackHigh/Alta densidade (K): ""
+*pt_BR.RIColorDensityBlackHigh 3/Mais escuro (+3): ""
+*pt_BR.RIColorDensityBlackHigh 2/Mais escuro (+2): ""
+*pt_BR.RIColorDensityBlackHigh 1/Mais escuro (+1): ""
+*pt_BR.RIColorDensityBlackHigh 0/Normal (0): ""
+*pt_BR.RIColorDensityBlackHigh -1/Mais claro (-1): ""
+*pt_BR.RIColorDensityBlackHigh -2/Mais claro (-2): ""
+*pt_BR.RIColorDensityBlackHigh -3/Mais claro (-3): ""
+
+*pt_BR.Translation AdvancedMedia/Manuseio do papel: ""
+*pt_BR.Translation Collate/Agrupado: ""
+*pt_BR.Collate False/Desligado: ""
+*pt_BR.Collate True/Ligado: ""
+
+*pt_BR.Translation MediaType/Tipo do papel: ""
+*pt_BR.MediaType Plain/Simples: ""
+*pt_BR.MediaType PlainThick/Simples grosso: ""
+*pt_BR.MediaType PlainThin/Simples fino: ""
+*pt_BR.MediaType Label/Rótulo: ""
+*pt_BR.MediaType Recycled/Reciclado: ""
+
+
+*pt_BR.Translation PrinterFunction/Opções específicas da impressora: ""
+*pt_BR.Translation RIsaveBlankSheet/Pular páginas em branco: ""
+*pt_BR.RIsaveBlankSheet False/Desligado: ""
+*pt_BR.RIsaveBlankSheet True/Ligado: ""
+
+
+*% === JP ===
+
+*ja.Translation PageSize/用紙のサイズ: ""
+*ja.PageSize A4/A4: ""
+*ja.PageSize A5/A5: ""
+*ja.PageSize A6/A6: ""
+*ja.PageSize B5/JIS B5: ""
+*ja.PageSize B6/JIS B6: ""
+*ja.PageSize Letter/US Letter: ""
+*ja.PageSize Executive/Executive: ""
+*ja.PageSize 16K/16K: ""
+*%ja.PageSize A5LEF/A5 (長辺とじ): ""
+*%ja.PageSize B6LEF/JIS B6 (長辺とじ): ""
+*ja.PageSize Legal/Legal: ""
+
+
+
+*ja.Translation PageRegion/用紙のサイズ: ""
+*ja.PageRegion A4/A4: ""
+*ja.PageRegion A5/A5: ""
+*ja.PageRegion A6/A6: ""
+*ja.PageRegion B5/JIS B5: ""
+*ja.PageRegion B6/JIS B6: ""
+*ja.PageRegion Letter/US Letter: ""
+*ja.PageRegion Executive/Executive: ""
+*ja.PageRegion 16K/16K: ""
+*%ja.PageRegion A5LEF/A5 (長辺とじ): ""
+*%ja.PageRegion B6LEF/JIS B6 (長辺とじ): ""
+*ja.PageRegion Legal/Legal: ""
+
+*ja.Translation Graphics/詳細設定: ""
+*ja.Translation ColorModel/カラーモード: ""
+*ja.ColorModel Gray/白黒: ""
+
+
+*ja.Translation DrvResolution/画像品質: ""
+*ja.DrvResolution 600dpi/600DPI: ""
+*ja.DrvResolution 1200dpi/1200DPI: ""
+
+*ja.Translation DrvDuplex/両面印刷: ""
+*ja.DrvDuplex None/片面印刷: ""
+*ja.DrvDuplex DrvDuplexNoTumble/長辺とじ: ""
+*ja.DrvDuplex DrvDuplexTumble/短辺とじ: ""
+
+
+*ja.Translation StpBrightness/輝度: ""
+
+*ja.Translation TonerMode/トナー節約モード: ""
+*ja.TonerMode 0/オフ: ""
+*ja.TonerMode 1/オン: ""
+
+
+*ja.Translation ImageRotation/画像回転: ""
+*ja.ImageRotation False/オフ: ""
+*ja.ImageRotation True/オン: ""
+
+
+*ja.Translation ColorBalanceGroup/色バランス: ""
+*ja.Translation RIColorDensityBlackLow/低濃度 (K): ""
+*ja.RIColorDensityBlackLow 3/より暗い (+3): ""
+*ja.RIColorDensityBlackLow 2/より暗い (+2): ""
+*ja.RIColorDensityBlackLow 1/より暗い (+1): ""
+*ja.RIColorDensityBlackLow 0/標準 (0): ""
+*ja.RIColorDensityBlackLow -1/より明るい (-1): ""
+*ja.RIColorDensityBlackLow -2/より明るい (-2): ""
+*ja.RIColorDensityBlackLow -3/より明るい (-3): ""
+*ja.Translation RIColorDensityBlackMid/中濃度 (K): ""
+*ja.RIColorDensityBlackMid 3/より暗い (+3): ""
+*ja.RIColorDensityBlackMid 2/より暗い (+2): ""
+*ja.RIColorDensityBlackMid 1/より暗い (+1): ""
+*ja.RIColorDensityBlackMid 0/標準 (0): ""
+*ja.RIColorDensityBlackMid -1/より明るい (-1): ""
+*ja.RIColorDensityBlackMid -2/より明るい (-2): ""
+*ja.RIColorDensityBlackMid -3/より明るい (-3): ""
+*ja.Translation RIColorDensityBlackHigh/高濃度 (K): ""
+*ja.RIColorDensityBlackHigh 3/より暗い (+3): ""
+*ja.RIColorDensityBlackHigh 2/より暗い (+2): ""
+*ja.RIColorDensityBlackHigh 1/より暗い (+1): ""
+*ja.RIColorDensityBlackHigh 0/標準 (0): ""
+*ja.RIColorDensityBlackHigh -1/より明るい (-1): ""
+*ja.RIColorDensityBlackHigh -2/より明るい (-2): ""
+*ja.RIColorDensityBlackHigh -3/より明るい (-3): ""
+
+*ja.Translation AdvancedMedia/用紙取り扱い: ""
+*ja.Translation Collate/部単位で印刷: ""
+*ja.Collate False/オフ: ""
+*ja.Collate True/オン: ""
+
+*ja.Translation MediaType/用紙のタイプ: ""
+*ja.MediaType Plain/普通紙: ""
+*ja.MediaType PlainThick/普通厚紙: ""
+*ja.MediaType PlainThin/普通薄紙: ""
+*ja.MediaType Label/ラベル: ""
+*ja.MediaType Recycled/再生紙: ""
+
+
+*ja.Translation PrinterFunction/プリンタ特定オプション: ""
+*ja.Translation RIsaveBlankSheet/空白ページをスキップ: ""
+*ja.RIsaveBlankSheet False/オフ: ""
+*ja.RIsaveBlankSheet True/オン: ""
+
+
+*% === T Chinese ===
+*zh_TW.Translation PageSize/紙張尺寸: ""
+*zh_TW.PageSize A4/A4: ""
+*zh_TW.PageSize A5/A5: ""
+*zh_TW.PageSize A6/A6: ""
+*zh_TW.PageSize B5/JIS B5: ""
+*zh_TW.PageSize B6/JIS B6: ""
+*zh_TW.PageSize Letter/US Letter: ""
+*zh_TW.PageSize Executive/Executive: ""
+*zh_TW.PageSize 16K/16K: ""
+*zh_TW.PageSize Legal/Legal: ""
+
+
+*zh_TW.Translation PageRegion/紙張尺寸: ""
+*zh_TW.PageRegion A4/A4: ""
+*zh_TW.PageRegion A5/A5: ""
+*zh_TW.PageRegion A6/A6: ""
+*zh_TW.PageRegion B5/JIS B5: ""
+*zh_TW.PageRegion B6/JIS B6: ""
+*zh_TW.PageRegion Letter/US Letter: ""
+*zh_TW.PageRegion Executive/Executive: ""
+*zh_TW.PageRegion 16K/16K: ""
+*zh_TW.PageRegion Legal/Legal: ""
+
+*zh_TW.Translation Graphics/詳細資料設定: ""
+*zh_TW.Translation ColorModel/Output Color: ""
+*zh_TW.ColorModel Gray/Black: ""
+
+
+*zh_TW.Translation DrvResolution/影像畫質: ""
+*zh_TW.DrvResolution 600dpi/600DPI: ""
+*zh_TW.DrvResolution 1200dpi/1200DPI: ""
+
+*zh_TW.Translation DrvDuplex/雙面: ""
+*zh_TW.DrvDuplex None/單面列印: ""
+*zh_TW.DrvDuplex DrvDuplexNoTumble/長邊裝訂: ""
+*zh_TW.DrvDuplex DrvDuplexTumble/短邊裝訂: ""
+
+
+*zh_TW.Translation StpBrightness/亮度: ""
+
+*zh_TW.Translation TonerMode/節省碳粉模式: ""
+*zh_TW.TonerMode 0/關閉: ""
+*zh_TW.TonerMode 1/啟動: ""
+
+
+*zh_TW.Translation ImageRotation/影像旋轉: ""
+*zh_TW.ImageRotation False/關閉: ""
+*zh_TW.ImageRotation True/啟動: ""
+
+
+*zh_TW.Translation ColorBalanceGroup/色彩平衡: ""
+*zh_TW.Translation RIColorDensityBlackLow/低濃度(K): ""
+*zh_TW.RIColorDensityBlackLow 3/較濃 (+3): ""
+*zh_TW.RIColorDensityBlackLow 2/較濃 (+2): ""
+*zh_TW.RIColorDensityBlackLow 1/較濃 (+1): ""
+*zh_TW.RIColorDensityBlackLow 0/標準 (0): ""
+*zh_TW.RIColorDensityBlackLow -1/較淡 (-1): ""
+*zh_TW.RIColorDensityBlackLow -2/較淡 (-2): ""
+*zh_TW.RIColorDensityBlackLow -3/較淡 (-3): ""
+*zh_TW.Translation RIColorDensityBlackMid/中濃度(K): ""
+*zh_TW.RIColorDensityBlackMid 3/較濃 (+3): ""
+*zh_TW.RIColorDensityBlackMid 2/較濃 (+2): ""
+*zh_TW.RIColorDensityBlackMid 1/較濃 (+1): ""
+*zh_TW.RIColorDensityBlackMid 0/標準 (0): ""
+*zh_TW.RIColorDensityBlackMid -1/較淡 (-1): ""
+*zh_TW.RIColorDensityBlackMid -2/較淡 (-2): ""
+*zh_TW.RIColorDensityBlackMid -3/較淡 (-3): ""
+*zh_TW.Translation RIColorDensityBlackHigh/高濃度(K): ""
+*zh_TW.RIColorDensityBlackHigh 3/較濃 (+3): ""
+*zh_TW.RIColorDensityBlackHigh 2/較濃 (+2): ""
+*zh_TW.RIColorDensityBlackHigh 1/較濃 (+1): ""
+*zh_TW.RIColorDensityBlackHigh 0/標準 (0): ""
+*zh_TW.RIColorDensityBlackHigh -1/較淡 (-1): ""
+*zh_TW.RIColorDensityBlackHigh -2/較淡 (-2): ""
+*zh_TW.RIColorDensityBlackHigh -3/較淡 (-3): ""
+
+*zh_TW.Translation AdvancedMedia/紙張處理方法: ""
+*zh_TW.Translation Collate/分頁: ""
+*zh_TW.Collate False/關閉: ""
+*zh_TW.Collate True/啟動: ""
+
+*zh_TW.Translation MediaType/紙張種類: ""
+*zh_TW.MediaType Plain/普通紙: ""
+*zh_TW.MediaType PlainThick/厚紙: ""
+*zh_TW.MediaType PlainThin/薄紙: ""
+*zh_TW.MediaType Label/標籤貼紙: ""
+*zh_TW.MediaType Recycled/再生紙: ""
+
+
+*zh_TW.Translation PrinterFunction/印表機特定選項: ""
+*zh_TW.Translation RIsaveBlankSheet/跳過空白頁: ""
+*zh_TW.RIsaveBlankSheet False/關閉: ""
+*zh_TW.RIsaveBlankSheet True/啟動: ""
+
+
+*% === Italian ===
+*it.Translation PageSize/Formato carta: ""
+*it.PageSize A4/A4: ""
+*it.PageSize A5/A5: ""
+*it.PageSize A6/A6: ""
+*it.PageSize B5/JIS B5: ""
+*it.PageSize B6/JIS B6: ""
+*it.PageSize Letter/US Letter: ""
+*it.PageSize Executive/Executive: ""
+*it.PageSize 16K/16K: ""
+*it.PageSize Legal/Legale: ""
+
+
+*it.Translation PageRegion/Formato carta: ""
+*it.PageRegion A4/A4: ""
+*it.PageRegion A5/A5: ""
+*it.PageRegion A6/A6: ""
+*it.PageRegion B5/JIS B5: ""
+*it.PageRegion B6/JIS B6: ""
+*it.PageRegion Letter/US Letter: ""
+*it.PageRegion Executive/Executive: ""
+*it.PageRegion 16K/16K: ""
+*it.PageRegion Legal/Legale: ""
+
+*it.Translation Graphics/Impostazioni dettagliate: ""
+*it.Translation ColorModel/Output Color: ""
+*it.ColorModel Gray/Black: ""
+
+
+*it.Translation DrvResolution/Qualità immagine: ""
+*it.DrvResolution 600dpi/600DPI: ""
+*it.DrvResolution 1200dpi/1200DPI: ""
+
+*it.Translation DrvDuplex/Duplex: ""
+*it.DrvDuplex None/Stampa su 1 lato: ""
+*it.DrvDuplex DrvDuplexNoTumble/Lato lungo: ""
+*it.DrvDuplex DrvDuplexTumble/Lato corto: ""
+
+
+*it.Translation StpBrightness/Luminosità: ""
+
+*it.Translation TonerMode/Modo risparmio toner: ""
+*it.TonerMode 0/No: ""
+*it.TonerMode 1/Si: ""
+
+
+*it.Translation ImageRotation/Rotazione immagine: ""
+*it.ImageRotation False/No: ""
+*it.ImageRotation True/Si: ""
+
+
+*it.Translation ColorBalanceGroup/Bilanc. colore: ""
+*it.Translation RIColorDensityBlackLow/Densità bassa (K): ""
+*it.RIColorDensityBlackLow 3/Più scuro (+3): ""
+*it.RIColorDensityBlackLow 2/Più scuro (+2): ""
+*it.RIColorDensityBlackLow 1/Più scuro (+1): ""
+*it.RIColorDensityBlackLow 0/Normale (0): ""
+*it.RIColorDensityBlackLow -1/Più chiaro (-1): ""
+*it.RIColorDensityBlackLow -2/Più chiaro (-2): ""
+*it.RIColorDensityBlackLow -3/Più chiaro (-3): ""
+*it.Translation RIColorDensityBlackMid/Densità media (K): ""
+*it.RIColorDensityBlackMid 3/Più scuro (+3): ""
+*it.RIColorDensityBlackMid 2/Più scuro (+2): ""
+*it.RIColorDensityBlackMid 1/Più scuro (+1): ""
+*it.RIColorDensityBlackMid 0/Normale (0): ""
+*it.RIColorDensityBlackMid -1/Più chiaro (-1): ""
+*it.RIColorDensityBlackMid -2/Più chiaro (-2): ""
+*it.RIColorDensityBlackMid -3/Più chiaro (-3): ""
+*it.Translation RIColorDensityBlackHigh/Densità alta (K): ""
+*it.RIColorDensityBlackHigh 3/Più scuro (+3): ""
+*it.RIColorDensityBlackHigh 2/Più scuro (+2): ""
+*it.RIColorDensityBlackHigh 1/Più scuro (+1): ""
+*it.RIColorDensityBlackHigh 0/Normale (0): ""
+*it.RIColorDensityBlackHigh -1/Più chiaro (-1): ""
+*it.RIColorDensityBlackHigh -2/Più chiaro (-2): ""
+*it.RIColorDensityBlackHigh -3/Più chiaro (-3): ""
+
+*it.Translation AdvancedMedia/Gestione carta: ""
+*it.Translation Collate/Fascicolate: ""
+*it.Collate False/No: ""
+*it.Collate True/Si: ""
+
+*it.Translation MediaType/Tipo di carta: ""
+*it.MediaType Plain/Standard: ""
+*it.MediaType PlainThick/Standard spessa: ""
+*it.MediaType PlainThin/Carta sottile: ""
+*it.MediaType Label/Etichetta: ""
+*it.MediaType Recycled/Riciclata: ""
+
+
+*it.Translation PrinterFunction/Opzioni specifiche stampante: ""
+*it.Translation RIsaveBlankSheet/Ignora pagine vuote: ""
+*it.RIsaveBlankSheet False/No: ""
+*it.RIsaveBlankSheet True/Si: ""
+
+
+*% === Danish ===
+*da.Translation PageSize/Papirstørrelse: ""
+*da.PageSize A4/A4: ""
+*da.PageSize A5/A5: ""
+*da.PageSize A6/A6: ""
+*da.PageSize B5/JIS B5: ""
+*da.PageSize B6/JIS B6: ""
+*da.PageSize Letter/US Letter: ""
+*da.PageSize Executive/Executive: ""
+*da.PageSize 16K/16K: ""
+*da.PageSize Legal/Legal: ""
+
+
+*da.Translation PageRegion/Papirstørrelse: ""
+*da.PageRegion A4/A4: ""
+*da.PageRegion A5/A5: ""
+*da.PageRegion A6/A6: ""
+*da.PageRegion B5/JIS B5: ""
+*da.PageRegion B6/JIS B6: ""
+*da.PageRegion Letter/US Letter: ""
+*da.PageRegion Executive/Executive: ""
+*da.PageRegion 16K/16K: ""
+*da.PageRegion Legal/Legal: ""
+
+*da.Translation Graphics/Detaljerede indstillinger: ""
+*da.Translation ColorModel/Output Color: ""
+*da.ColorModel Gray/Black: ""
+
+
+*da.Translation DrvResolution/Billedkvalitet: ""
+*da.DrvResolution 600dpi/600DPI: ""
+*da.DrvResolution 1200dpi/1200DPI: ""
+
+*da.Translation DrvDuplex/Dupleks: ""
+*da.DrvDuplex None/1-sidet udskrift: ""
+*da.DrvDuplex DrvDuplexNoTumble/Bogformat: ""
+*da.DrvDuplex DrvDuplexTumble/Blokformat: ""
+
+
+*da.Translation StpBrightness/Lysstyrke: ""
+
+*da.Translation TonerMode/Tonerbesparelse: ""
+*da.TonerMode 0/Fra: ""
+*da.TonerMode 1/Til: ""
+
+
+*da.Translation ImageRotation/Billedrotation: ""
+*da.ImageRotation False/Fra: ""
+*da.ImageRotation True/Til: ""
+
+
+*da.Translation ColorBalanceGroup/Farvebalance: ""
+*da.Translation RIColorDensityBlackLow/Lav densitet (S): ""
+*da.RIColorDensityBlackLow 3/Mørkere (+3): ""
+*da.RIColorDensityBlackLow 2/Mørkere (+2): ""
+*da.RIColorDensityBlackLow 1/Mørkere (+1): ""
+*da.RIColorDensityBlackLow 0/Normal (0): ""
+*da.RIColorDensityBlackLow -1/Lysere (-1): ""
+*da.RIColorDensityBlackLow -2/Lysere (-2): ""
+*da.RIColorDensityBlackLow -3/Lysere (-3): ""
+*da.Translation RIColorDensityBlackMid/Medium densitet (S): ""
+*da.RIColorDensityBlackMid 3/Mørkere (+3): ""
+*da.RIColorDensityBlackMid 2/Mørkere (+2): ""
+*da.RIColorDensityBlackMid 1/Mørkere (+1): ""
+*da.RIColorDensityBlackMid 0/Normal (0): ""
+*da.RIColorDensityBlackMid -1/Lysere (-1): ""
+*da.RIColorDensityBlackMid -2/Lysere (-2): ""
+*da.RIColorDensityBlackMid -3/Lysere (-3): ""
+*da.Translation RIColorDensityBlackHigh/Høj densitet (S): ""
+*da.RIColorDensityBlackHigh 3/Mørkere (+3): ""
+*da.RIColorDensityBlackHigh 2/Mørkere (+2): ""
+*da.RIColorDensityBlackHigh 1/Mørkere (+1): ""
+*da.RIColorDensityBlackHigh 0/Normal (0): ""
+*da.RIColorDensityBlackHigh -1/Lysere (-1): ""
+*da.RIColorDensityBlackHigh -2/Lysere (-2): ""
+*da.RIColorDensityBlackHigh -3/Lysere (-3): ""
+
+*da.Translation AdvancedMedia/Papirhåndtering: ""
+*da.Translation Collate/Sorteret: ""
+*da.Collate False/Fra: ""
+*da.Collate True/Til: ""
+
+*da.Translation MediaType/Papirtype: ""
+*da.MediaType Plain/Almindelig: ""
+*da.MediaType PlainThick/Almindelig tyk: ""
+*da.MediaType PlainThin/Tyndt papir: ""
+*da.MediaType Label/Etikette: ""
+*da.MediaType Recycled/Genbrugt: ""
+
+
+*da.Translation PrinterFunction/Specifikke printeralternativer: ""
+*da.Translation RIsaveBlankSheet/Spring blanke sider over: ""
+*da.RIsaveBlankSheet False/Fra: ""
+*da.RIsaveBlankSheet True/Til: ""
+
+
+*% === Dutch ===
+*nl.Translation PageSize/Papierformaat: ""
+*nl.PageSize A4/A4: ""
+*nl.PageSize A5/A5: ""
+*nl.PageSize A6/A6: ""
+*nl.PageSize B5/JIS B5: ""
+*nl.PageSize B6/JIS B6: ""
+*nl.PageSize Letter/US Letter: ""
+*nl.PageSize Executive/Executive: ""
+*nl.PageSize 16K/16K: ""
+*nl.PageSize Legal/Legal: ""
+
+
+*nl.Translation PageRegion/Papierformaat: ""
+*nl.PageRegion A4/A4: ""
+*nl.PageRegion A5/A5: ""
+*nl.PageRegion A6/A6: ""
+*nl.PageRegion B5/JIS B5: ""
+*nl.PageRegion B6/JIS B6: ""
+*nl.PageRegion Letter/US Letter: ""
+*nl.PageRegion Executive/Executive: ""
+*nl.PageRegion 16K/16K: ""
+*nl.PageRegion Legal/Legal: ""
+
+*nl.Translation Graphics/Specifieke instellingen: ""
+*nl.Translation ColorModel/Output Color: ""
+*nl.ColorModel Gray/Black: ""
+
+
+*nl.Translation DrvResolution/Afdrukkwaliteit: ""
+*nl.DrvResolution 600dpi/600DPI: ""
+*nl.DrvResolution 1200dpi/1200DPI: ""
+
+*nl.Translation DrvDuplex/Dubbelzijdig: ""
+*nl.DrvDuplex None/1-zijdige afdruk: ""
+*nl.DrvDuplex DrvDuplexNoTumble/Omslaan via lange zijde: ""
+*nl.DrvDuplex DrvDuplexTumble/Omslaan via korte zijde: ""
+
+
+*nl.Translation StpBrightness/Helderheid: ""
+
+*nl.Translation TonerMode/Modus Tonerbesparing: ""
+*nl.TonerMode 0/Uit: ""
+*nl.TonerMode 1/Aan: ""
+
+
+*nl.Translation ImageRotation/Beeldrotatie: ""
+*nl.ImageRotation False/Uit: ""
+*nl.ImageRotation True/Aan: ""
+
+
+*nl.Translation ColorBalanceGroup/Kleurbalans: ""
+*nl.Translation RIColorDensityBlackLow/Lage densiteit (Z): ""
+*nl.RIColorDensityBlackLow 3/Donkerder (+3): ""
+*nl.RIColorDensityBlackLow 2/Donkerder (+2): ""
+*nl.RIColorDensityBlackLow 1/Donkerder (+1): ""
+*nl.RIColorDensityBlackLow 0/Normaal (0): ""
+*nl.RIColorDensityBlackLow -1/Lichter (-1): ""
+*nl.RIColorDensityBlackLow -2/Lichter (-2): ""
+*nl.RIColorDensityBlackLow -3/Lichter (-3): ""
+*nl.Translation RIColorDensityBlackMid/Normale densiteit (Z): ""
+*nl.RIColorDensityBlackMid 3/Donkerder (+3): ""
+*nl.RIColorDensityBlackMid 2/Donkerder (+2): ""
+*nl.RIColorDensityBlackMid 1/Donkerder (+1): ""
+*nl.RIColorDensityBlackMid 0/Normaal (0): ""
+*nl.RIColorDensityBlackMid -1/Lichter (-1): ""
+*nl.RIColorDensityBlackMid -2/Lichter (-2): ""
+*nl.RIColorDensityBlackMid -3/Lichter (-3): ""
+*nl.Translation RIColorDensityBlackHigh/Hoge densiteit (Z): ""
+*nl.RIColorDensityBlackHigh 3/Donkerder (+3): ""
+*nl.RIColorDensityBlackHigh 2/Donkerder (+2): ""
+*nl.RIColorDensityBlackHigh 1/Donkerder (+1): ""
+*nl.RIColorDensityBlackHigh 0/Normaal (0): ""
+*nl.RIColorDensityBlackHigh -1/Lichter (-1): ""
+*nl.RIColorDensityBlackHigh -2/Lichter (-2): ""
+*nl.RIColorDensityBlackHigh -3/Lichter (-3): ""
+
+*nl.Translation AdvancedMedia/Papierverwerking: ""
+*nl.Translation Collate/Gesorteerd: ""
+*nl.Collate False/Uit: ""
+*nl.Collate True/Aan: ""
+
+*nl.Translation MediaType/Papiersoort: ""
+*nl.MediaType Plain/Normaal: ""
+*nl.MediaType PlainThick/Normaal dik: ""
+*nl.MediaType PlainThin/Dun papier: ""
+*nl.MediaType Label/Etiketten: ""
+*nl.MediaType Recycled/Gerecycled: ""
+
+
+*nl.Translation PrinterFunction/Printerspecifieke opties: ""
+*nl.Translation RIsaveBlankSheet/Blanco pagina's overslaan: ""
+*nl.RIsaveBlankSheet False/Uit: ""
+*nl.RIsaveBlankSheet True/Aan: ""
+
+
+*% === Norwegian ===
+*nb.Translation PageSize/Papirstørrelse: ""
+*nb.PageSize A4/A4: ""
+*nb.PageSize A5/A5: ""
+*nb.PageSize A6/A6: ""
+*nb.PageSize B5/JIS B5: ""
+*nb.PageSize B6/JIS B6: ""
+*nb.PageSize Letter/US Letter: ""
+*nb.PageSize Executive/Executive: ""
+*nb.PageSize 16K/16K: ""
+*nb.PageSize Legal/Legal: ""
+
+
+*nb.Translation PageRegion/Papirstørrelse: ""
+*nb.PageRegion A4/A4: ""
+*nb.PageRegion A5/A5: ""
+*nb.PageRegion A6/A6: ""
+*nb.PageRegion B5/JIS B5: ""
+*nb.PageRegion B6/JIS B6: ""
+*nb.PageRegion Letter/US Letter: ""
+*nb.PageRegion Executive/Executive: ""
+*nb.PageRegion 16K/16K: ""
+*nb.PageRegion Legal/Legal: ""
+
+*nb.Translation Graphics/Detaljerte innstillinger: ""
+*nb.Translation ColorModel/Output Color: ""
+*nb.ColorModel Gray/Black: ""
+
+
+*nb.Translation DrvResolution/Bildekvalitet: ""
+*nb.DrvResolution 600dpi/600DPI: ""
+*nb.DrvResolution 1200dpi/1200DPI: ""
+
+*nb.Translation DrvDuplex/Tosidig: ""
+*nb.DrvDuplex None/Ensidig utskrift: ""
+*nb.DrvDuplex DrvDuplexNoTumble/Snu på langsiden: ""
+*nb.DrvDuplex DrvDuplexTumble/Snu på kortsiden: ""
+
+
+*nb.Translation StpBrightness/Lysstyrke: ""
+
+*nb.Translation TonerMode/Sparemodus for fargetoner: ""
+*nb.TonerMode 0/Av: ""
+*nb.TonerMode 1/På: ""
+
+
+*nb.Translation ImageRotation/Bilderotering: ""
+*nb.ImageRotation False/Av: ""
+*nb.ImageRotation True/På: ""
+
+
+*nb.Translation ColorBalanceGroup/Fargebalanse: ""
+*nb.Translation RIColorDensityBlackLow/Lav tetthet (K): ""
+*nb.RIColorDensityBlackLow 3/Mørkere (+3): ""
+*nb.RIColorDensityBlackLow 2/Mørkere (+2): ""
+*nb.RIColorDensityBlackLow 1/Mørkere (+1): ""
+*nb.RIColorDensityBlackLow 0/Normal (0): ""
+*nb.RIColorDensityBlackLow -1/Lysere (-1): ""
+*nb.RIColorDensityBlackLow -2/Lysere (-2): ""
+*nb.RIColorDensityBlackLow -3/Lysere (-3): ""
+*nb.Translation RIColorDensityBlackMid/Middels tetthet (K): ""
+*nb.RIColorDensityBlackMid 3/Mørkere (+3): ""
+*nb.RIColorDensityBlackMid 2/Mørkere (+2): ""
+*nb.RIColorDensityBlackMid 1/Mørkere (+1): ""
+*nb.RIColorDensityBlackMid 0/Normal (0): ""
+*nb.RIColorDensityBlackMid -1/Lysere (-1): ""
+*nb.RIColorDensityBlackMid -2/Lysere (-2): ""
+*nb.RIColorDensityBlackMid -3/Lysere (-3): ""
+*nb.Translation RIColorDensityBlackHigh/Høy tetthet (K): ""
+*nb.RIColorDensityBlackHigh 3/Mørkere (+3): ""
+*nb.RIColorDensityBlackHigh 2/Mørkere (+2): ""
+*nb.RIColorDensityBlackHigh 1/Mørkere (+1): ""
+*nb.RIColorDensityBlackHigh 0/Normal (0): ""
+*nb.RIColorDensityBlackHigh -1/Lysere (-1): ""
+*nb.RIColorDensityBlackHigh -2/Lysere (-2): ""
+*nb.RIColorDensityBlackHigh -3/Lysere (-3): ""
+
+*nb.Translation AdvancedMedia/Papirbehandling: ""
+*nb.Translation Collate/Kollatert: ""
+*nb.Collate False/Av: ""
+*nb.Collate True/På: ""
+
+*nb.Translation MediaType/Papirtype: ""
+*nb.MediaType Plain/Vanlig: ""
+*nb.MediaType PlainThick/Vanlig tykt: ""
+*nb.MediaType PlainThin/Tynt papir: ""
+*nb.MediaType Label/Etikett: ""
+*nb.MediaType Recycled/Resirkulert: ""
+
+
+*nb.Translation PrinterFunction/Spesielle skriveralternativer: ""
+*nb.Translation RIsaveBlankSheet/Hopp over blanke sider: ""
+*nb.RIsaveBlankSheet False/Av: ""
+*nb.RIsaveBlankSheet True/På: ""
+
+*% === Norwegian (Filter Dialog)===
+*no.Translation PageSize/Papirstørrelse: ""
+*no.PageSize A4/A4: ""
+*no.PageSize A5/A5: ""
+*no.PageSize A6/A6: ""
+*no.PageSize B5/JIS B5: ""
+*no.PageSize B6/JIS B6: ""
+*no.PageSize Letter/US Letter: ""
+*no.PageSize Executive/Executive: ""
+*no.PageSize 16K/16K: ""
+*no.PageSize Legal/Legal: ""
+
+
+*no.Translation PageRegion/Papirstørrelse: ""
+*no.PageRegion A4/A4: ""
+*no.PageRegion A5/A5: ""
+*no.PageRegion A6/A6: ""
+*no.PageRegion B5/JIS B5: ""
+*no.PageRegion B6/JIS B6: ""
+*no.PageRegion Letter/US Letter: ""
+*no.PageRegion Executive/Executive: ""
+*no.PageRegion 16K/16K: ""
+*no.PageRegion Legal/Legal: ""
+
+*no.Translation Graphics/Detaljerte innstillinger: ""
+*no.Translation ColorModel/Output Color: ""
+*no.ColorModel Gray/Black: ""
+
+
+*no.Translation DrvResolution/Bildekvalitet: ""
+*no.DrvResolution 600dpi/600DPI: ""
+*no.DrvResolution 1200dpi/1200DPI: ""
+
+*no.Translation DrvDuplex/Tosidig: ""
+*no.DrvDuplex None/Ensidig utskrift: ""
+*no.DrvDuplex DrvDuplexNoTumble/Snu på langsiden: ""
+*no.DrvDuplex DrvDuplexTumble/Snu på kortsiden: ""
+
+
+*no.Translation StpBrightness/Lysstyrke: ""
+
+*no.Translation TonerMode/Sparemodus for fargetoner: ""
+*no.TonerMode 0/Av: ""
+*no.TonerMode 1/På: ""
+
+
+*no.Translation ImageRotation/Bilderotering: ""
+*no.ImageRotation False/Av: ""
+*no.ImageRotation True/På: ""
+
+
+*no.Translation ColorBalanceGroup/Fargebalanse: ""
+*no.Translation RIColorDensityBlackLow/Lav tetthet (K): ""
+*no.RIColorDensityBlackLow 3/Mørkere (+3): ""
+*no.RIColorDensityBlackLow 2/Mørkere (+2): ""
+*no.RIColorDensityBlackLow 1/Mørkere (+1): ""
+*no.RIColorDensityBlackLow 0/Normal (0): ""
+*no.RIColorDensityBlackLow -1/Lysere (-1): ""
+*no.RIColorDensityBlackLow -2/Lysere (-2): ""
+*no.RIColorDensityBlackLow -3/Lysere (-3): ""
+*no.Translation RIColorDensityBlackMid/Middels tetthet (K): ""
+*no.RIColorDensityBlackMid 3/Mørkere (+3): ""
+*no.RIColorDensityBlackMid 2/Mørkere (+2): ""
+*no.RIColorDensityBlackMid 1/Mørkere (+1): ""
+*no.RIColorDensityBlackMid 0/Normal (0): ""
+*no.RIColorDensityBlackMid -1/Lysere (-1): ""
+*no.RIColorDensityBlackMid -2/Lysere (-2): ""
+*no.RIColorDensityBlackMid -3/Lysere (-3): ""
+*no.Translation RIColorDensityBlackHigh/Høy tetthet (K): ""
+*no.RIColorDensityBlackHigh 3/Mørkere (+3): ""
+*no.RIColorDensityBlackHigh 2/Mørkere (+2): ""
+*no.RIColorDensityBlackHigh 1/Mørkere (+1): ""
+*no.RIColorDensityBlackHigh 0/Normal (0): ""
+*no.RIColorDensityBlackHigh -1/Lysere (-1): ""
+*no.RIColorDensityBlackHigh -2/Lysere (-2): ""
+*no.RIColorDensityBlackHigh -3/Lysere (-3): ""
+
+*no.Translation AdvancedMedia/Papirbehandling: ""
+*no.Translation Collate/Kollatert: ""
+*no.Collate False/Av: ""
+*no.Collate True/På: ""
+
+*no.Translation MediaType/Papirtype: ""
+*no.MediaType Plain/Vanlig: ""
+*no.MediaType PlainThick/Vanlig tykt: ""
+*no.MediaType PlainThin/Tynt papir: ""
+*no.MediaType Label/Etikett: ""
+*no.MediaType Recycled/Resirkulert: ""
+
+
+*no.Translation PrinterFunction/Spesielle skriveralternativer: ""
+*no.Translation RIsaveBlankSheet/Hopp over blanke sider: ""
+*no.RIsaveBlankSheet False/Av: ""
+*no.RIsaveBlankSheet True/På: ""
+
+
+*% === Swedish ===
+*sv.Translation PageSize/Pappersstorlek: ""
+*sv.PageSize A4/A4: ""
+*sv.PageSize A5/A5: ""
+*sv.PageSize A6/A6: ""
+*sv.PageSize B5/JIS B5: ""
+*sv.PageSize B6/JIS B6: ""
+*sv.PageSize Letter/US Letter: ""
+*sv.PageSize Executive/Executive: ""
+*sv.PageSize 16K/16K: ""
+*sv.PageSize Legal/Legal: ""
+
+
+*sv.Translation PageRegion/Pappersstorlek: ""
+*sv.PageRegion A4/A4: ""
+*sv.PageRegion A5/A5: ""
+*sv.PageRegion A6/A6: ""
+*sv.PageRegion B5/JIS B5: ""
+*sv.PageRegion B6/JIS B6: ""
+*sv.PageRegion Letter/US Letter: ""
+*sv.PageRegion Executive/Executive: ""
+*sv.PageRegion 16K/16K: ""
+*sv.PageRegion Legal/Legal: ""
+
+*sv.Translation Graphics/Detaljerade inställningar: ""
+*sv.Translation ColorModel/Output Color: ""
+*sv.ColorModel Gray/Black: ""
+
+
+*sv.Translation DrvResolution/Bildkvalitet: ""
+*sv.DrvResolution 600dpi/600DPI: ""
+*sv.DrvResolution 1200dpi/1200DPI: ""
+
+*sv.Translation DrvDuplex/Duplex: ""
+*sv.DrvDuplex None/1-sidig utskrift: ""
+*sv.DrvDuplex DrvDuplexNoTumble/Vänd längs långsida: ""
+*sv.DrvDuplex DrvDuplexTumble/Vänd längs kortsida: ""
+
+
+*sv.Translation StpBrightness/Klarhet: ""
+
+*sv.Translation TonerMode/Tonersparläge: ""
+*sv.TonerMode 0/Av: ""
+*sv.TonerMode 1/På: ""
+
+
+*sv.Translation ImageRotation/Bildrotation: ""
+*sv.ImageRotation False/Av: ""
+*sv.ImageRotation True/På: ""
+
+
+*sv.Translation ColorBalanceGroup/Färgbalans: ""
+*sv.Translation RIColorDensityBlackLow/Låg densitet (K): ""
+*sv.RIColorDensityBlackLow 3/Mörkare (+3): ""
+*sv.RIColorDensityBlackLow 2/Mörkare (+2): ""
+*sv.RIColorDensityBlackLow 1/Mörkare (+1): ""
+*sv.RIColorDensityBlackLow 0/Normal (0): ""
+*sv.RIColorDensityBlackLow -1/Ljusare (-1): ""
+*sv.RIColorDensityBlackLow -2/Ljusare (-2): ""
+*sv.RIColorDensityBlackLow -3/Ljusare (-3): ""
+*sv.Translation RIColorDensityBlackMid/Medeldensitet (K): ""
+*sv.RIColorDensityBlackMid 3/Mörkare (+3): ""
+*sv.RIColorDensityBlackMid 2/Mörkare (+2): ""
+*sv.RIColorDensityBlackMid 1/Mörkare (+1): ""
+*sv.RIColorDensityBlackMid 0/Normal (0): ""
+*sv.RIColorDensityBlackMid -1/Ljusare (-1): ""
+*sv.RIColorDensityBlackMid -2/Ljusare (-2): ""
+*sv.RIColorDensityBlackMid -3/Ljusare (-3): ""
+*sv.Translation RIColorDensityBlackHigh/Hög densitet (K): ""
+*sv.RIColorDensityBlackHigh 3/Mörkare (+3): ""
+*sv.RIColorDensityBlackHigh 2/Mörkare (+2): ""
+*sv.RIColorDensityBlackHigh 1/Mörkare (+1): ""
+*sv.RIColorDensityBlackHigh 0/Normal (0): ""
+*sv.RIColorDensityBlackHigh -1/Ljusare (-1): ""
+*sv.RIColorDensityBlackHigh -2/Ljusare (-2): ""
+*sv.RIColorDensityBlackHigh -3/Ljusare (-3): ""
+
+*sv.Translation AdvancedMedia/Pappershantering: ""
+*sv.Translation Collate/Sorterad: ""
+*sv.Collate False/Av: ""
+*sv.Collate True/På: ""
+
+*sv.Translation MediaType/Papperstyp: ""
+*sv.MediaType Plain/Vanligt: ""
+*sv.MediaType PlainThick/Vanligt tjockt: ""
+*sv.MediaType PlainThin/Tunt papper: ""
+*sv.MediaType Label/Etikett: ""
+*sv.MediaType Recycled/Återvunnet: ""
+
+
+*sv.Translation PrinterFunction/Särskilda skrivaralternativ: ""
+*sv.Translation RIsaveBlankSheet/Hoppa över blanka sidor: ""
+*sv.RIsaveBlankSheet False/Av: ""
+*sv.RIsaveBlankSheet True/På: ""
+
+
+*% === Turkish ===
+*tr.Translation PageSize/Kağıt Boyutu: ""
+*tr.PageSize A4/A4: ""
+*tr.PageSize A5/A5: ""
+*tr.PageSize A6/A6: ""
+*tr.PageSize B5/JIS B5: ""
+*tr.PageSize B6/JIS B6: ""
+*tr.PageSize Letter/US Letter: ""
+*tr.PageSize Executive/Executive: ""
+*tr.PageSize 16K/16K: ""
+*tr.PageSize Legal/Legal: ""
+
+
+*tr.Translation PageRegion/Kağıt Boyutu: ""
+*tr.PageRegion A4/A4: ""
+*tr.PageRegion A5/A5: ""
+*tr.PageRegion A6/A6: ""
+*tr.PageRegion B5/JIS B5: ""
+*tr.PageRegion B6/JIS B6: ""
+*tr.PageRegion Letter/US Letter: ""
+*tr.PageRegion Executive/Executive: ""
+*tr.PageRegion Legal/Legal: ""
+
+*tr.Translation Graphics/Ayrıntılı Ayarlar: ""
+*tr.Translation ColorModel/Output Color: ""
+*tr.ColorModel Gray/Black: ""
+
+
+*tr.Translation DrvResolution/Görüntü Kalitesi: ""
+*tr.DrvResolution 600dpi/600DPI: ""
+*tr.DrvResolution 1200dpi/1200DPI: ""
+
+*tr.Translation DrvDuplex/Çift Yönlü: ""
+*tr.DrvDuplex None/1 Taraflı Yazdırma: ""
+*tr.DrvDuplex DrvDuplexNoTumble/Uzun Kenarda Döndür: ""
+*tr.DrvDuplex DrvDuplexTumble/Kısa Kenarda Döndür: ""
+
+
+*tr.Translation StpBrightness/Parlaklık: ""
+
+*tr.Translation TonerMode/Toner Tasarrufu Modu: ""
+*tr.TonerMode 0/Kapalı: ""
+*tr.TonerMode 1/Açık: ""
+
+
+*tr.Translation ImageRotation/Görüntü Döndürme: ""
+*tr.ImageRotation False/Kapalı: ""
+*tr.ImageRotation True/Açık: ""
+
+
+*tr.Translation ColorBalanceGroup/Renk Dengesi: ""
+*tr.Translation RIColorDensityBlackLow/Düşük Yoğunluk (K): ""
+*tr.RIColorDensityBlackLow 3/Daha Koyu (+3): ""
+*tr.RIColorDensityBlackLow 2/Daha Koyu (+2): ""
+*tr.RIColorDensityBlackLow 1/Daha Koyu (+1): ""
+*tr.RIColorDensityBlackLow 0/Normal (0): ""
+*tr.RIColorDensityBlackLow -1/Daha Açık (-1): ""
+*tr.RIColorDensityBlackLow -2/Daha Açık (-2): ""
+*tr.RIColorDensityBlackLow -3/Daha Açık (-3): ""
+*tr.Translation RIColorDensityBlackMid/Orta Yoğunluk (K): ""
+*tr.RIColorDensityBlackMid 3/Daha Koyu (+3): ""
+*tr.RIColorDensityBlackMid 2/Daha Koyu (+2): ""
+*tr.RIColorDensityBlackMid 1/Daha Koyu (+1): ""
+*tr.RIColorDensityBlackMid 0/Normal (0): ""
+*tr.RIColorDensityBlackMid -1/Daha Açık (-1): ""
+*tr.RIColorDensityBlackMid -2/Daha Açık (-2): ""
+*tr.RIColorDensityBlackMid -3/Daha Açık (-3): ""
+*tr.Translation RIColorDensityBlackHigh/Yüksek Yoğunluk (K): ""
+*tr.RIColorDensityBlackHigh 3/Daha Koyu (+3): ""
+*tr.RIColorDensityBlackHigh 2/Daha Koyu (+2): ""
+*tr.RIColorDensityBlackHigh 1/Daha Koyu (+1): ""
+*tr.RIColorDensityBlackHigh 0/Normal (0): ""
+*tr.RIColorDensityBlackHigh -1/Daha Açık (-1): ""
+*tr.RIColorDensityBlackHigh -2/Daha Açık (-2): ""
+*tr.RIColorDensityBlackHigh -3/Daha Açık (-3): ""
+
+*tr.Translation AdvancedMedia/Kağıt İşleme: ""
+*tr.Translation Collate/Harmanlı: ""
+*tr.Collate False/Kapalı: ""
+*tr.Collate True/Açık: ""
+
+*tr.Translation MediaType/Kağıt Türü: ""
+*tr.MediaType Plain/Düz: ""
+*tr.MediaType PlainThick/Düz Kalın: ""
+*tr.MediaType PlainThin/İnce Kağıt: ""
+*tr.MediaType Label/Etiket: ""
+*tr.MediaType Recycled/Geri Dönüştürülmüş: ""
+
+
+*tr.Translation PrinterFunction/Yazıcıya Özgü Seçenekler: ""
+*tr.Translation RIsaveBlankSheet/Boş Sayfaları Atla: ""
+*tr.RIsaveBlankSheet False/Kapalı: ""
+*tr.RIsaveBlankSheet True/Açık: ""
+
+
+*% === Portuguese ===
+*pt.Translation PageSize/Formato do Papel: ""
+*pt.PageSize A4/A4: ""
+*pt.PageSize A5/A5: ""
+*pt.PageSize A6/A6: ""
+*pt.PageSize B5/JIS B5: ""
+*pt.PageSize B6/JIS B6: ""
+*pt.PageSize Letter/US Letter: ""
+*pt.PageSize Executive/Executive: ""
+*pt.PageSize 16K/16K: ""
+*pt.PageSize Legal/Legal: ""
+
+
+*pt.Translation PageRegion/Formato do Papel: ""
+*pt.PageRegion A4/A4: ""
+*pt.PageRegion A5/A5: ""
+*pt.PageRegion A6/A6: ""
+*pt.PageRegion B5/JIS B5: ""
+*pt.PageRegion B6/JIS B6: ""
+*pt.PageRegion Letter/US Letter: ""
+*pt.PageRegion Executive/Executive: ""
+*pt.PageRegion 16K/16K: ""
+*pt.PageRegion Legal/Legal: ""
+
+*pt.Translation Graphics/Definições detalhadas: ""
+*pt.Translation ColorModel/Output Color: ""
+*pt.ColorModel Gray/Black: ""
+
+
+*pt.Translation DrvResolution/Qualidade de Imagem: ""
+*pt.DrvResolution 600dpi/600DPI: ""
+*pt.DrvResolution 1200dpi/1200DPI: ""
+
+*pt.Translation DrvDuplex/Duplex: ""
+*pt.DrvDuplex None/Impressão 1 face: ""
+*pt.DrvDuplex DrvDuplexNoTumble/Inverter para o lado maior: ""
+*pt.DrvDuplex DrvDuplexTumble/Inverter para o lado menor: ""
+
+
+*pt.Translation StpBrightness/Luminosidade: ""
+
+*pt.Translation TonerMode/Modo Poupança de Toner: ""
+*pt.TonerMode 0/Desligado: ""
+*pt.TonerMode 1/Ligado: ""
+
+
+*pt.Translation ImageRotation/Rotação de imagem: ""
+*pt.ImageRotation False/Desligado: ""
+*pt.ImageRotation True/Ligado: ""
+
+
+*pt.Translation ColorBalanceGroup/Equilíbrio de Cor: ""
+*pt.Translation RIColorDensityBlackLow/Densidade baixa (P): ""
+*pt.RIColorDensityBlackLow 3/Mais escuro (+3): ""
+*pt.RIColorDensityBlackLow 2/Mais escuro (+2): ""
+*pt.RIColorDensityBlackLow 1/Mais escuro (+1): ""
+*pt.RIColorDensityBlackLow 0/Normal (0): ""
+*pt.RIColorDensityBlackLow -1/Mais claro (-1): ""
+*pt.RIColorDensityBlackLow -2/Mais claro (-2): ""
+*pt.RIColorDensityBlackLow -3/Mais claro (-3): ""
+*pt.Translation RIColorDensityBlackMid/Densidade média (P): ""
+*pt.RIColorDensityBlackMid 3/Mais escuro (+3): ""
+*pt.RIColorDensityBlackMid 2/Mais escuro (+2): ""
+*pt.RIColorDensityBlackMid 1/Mais escuro (+1): ""
+*pt.RIColorDensityBlackMid 0/Normal (0): ""
+*pt.RIColorDensityBlackMid -1/Mais claro (-1): ""
+*pt.RIColorDensityBlackMid -2/Mais claro (-2): ""
+*pt.RIColorDensityBlackMid -3/Mais claro (-3): ""
+*pt.Translation RIColorDensityBlackHigh/Densidade alta (P): ""
+*pt.RIColorDensityBlackHigh 3/Mais escuro (+3): ""
+*pt.RIColorDensityBlackHigh 2/Mais escuro (+2): ""
+*pt.RIColorDensityBlackHigh 1/Mais escuro (+1): ""
+*pt.RIColorDensityBlackHigh 0/Normal (0): ""
+*pt.RIColorDensityBlackHigh -1/Mais claro (-1): ""
+*pt.RIColorDensityBlackHigh -2/Mais claro (-2): ""
+*pt.RIColorDensityBlackHigh -3/Mais claro (-3): ""
+
+*pt.Translation AdvancedMedia/Alimentação de papel: ""
+*pt.Translation Collate/Separadas: ""
+*pt.Collate False/Desligado: ""
+*pt.Collate True/Ligado: ""
+
+*pt.Translation MediaType/Tipo de Papel: ""
+*pt.MediaType Plain/Comum: ""
+*pt.MediaType PlainThick/Comum espesso: ""
+*pt.MediaType PlainThin/Papel Fino: ""
+*pt.MediaType Label/Etiqueta: ""
+*pt.MediaType Recycled/Reciclado: ""
+
+
+*pt.Translation PrinterFunction/Opções específicas da impressora: ""
+*pt.Translation RIsaveBlankSheet/Ignorar páginas em branco: ""
+*pt.RIsaveBlankSheet False/Desligado: ""
+*pt.RIsaveBlankSheet True/Ligado: ""
+
+
+*% === Polish ===
+*pl.Translation PageSize/Rozmiar papieru: ""
+*pl.PageSize A4/A4: ""
+*pl.PageSize A5/A5: ""
+*pl.PageSize A6/A6: ""
+*pl.PageSize B5/JIS B5: ""
+*pl.PageSize B6/JIS B6: ""
+*pl.PageSize Letter/US Letter: ""
+*pl.PageSize Executive/Executive: ""
+*pl.PageSize 16K/16K: ""
+*pl.PageSize Legal/Legal: ""
+
+
+*pl.Translation PageRegion/Rozmiar papieru: ""
+*pl.PageRegion A4/A4: ""
+*pl.PageRegion A5/A5: ""
+*pl.PageRegion A6/A6: ""
+*pl.PageRegion B5/JIS B5: ""
+*pl.PageRegion B6/JIS B6: ""
+*pl.PageRegion Letter/US Letter: ""
+*pl.PageRegion Executive/Executive: ""
+*pl.PageRegion 16K/16K: ""
+*pl.PageRegion Legal/Legal: ""
+
+*pl.Translation Graphics/Ust. szczeg.: ""
+*pl.Translation ColorModel/Output Color: ""
+*pl.ColorModel Gray/Black: ""
+
+
+*pl.Translation DrvResolution/Jakość obrazu: ""
+*pl.DrvResolution 600dpi/600DPI: ""
+*pl.DrvResolution 1200dpi/1200DPI: ""
+
+*pl.Translation DrvDuplex/Dupleks: ""
+*pl.DrvDuplex None/1-str. drukowanie: ""
+*pl.DrvDuplex DrvDuplexNoTumble/Obrót wzdłuż długiej krawędzi: ""
+*pl.DrvDuplex DrvDuplexTumble/Obrót wzdłuż krótkiej krawędzi: ""
+
+
+*pl.Translation StpBrightness/Jasność: ""
+
+*pl.Translation TonerMode/Tryb oszczędzania toneru: ""
+*pl.TonerMode 0/Wył.: ""
+*pl.TonerMode 1/Wł.: ""
+
+
+*pl.Translation ImageRotation/Obrót obrazu: ""
+*pl.ImageRotation False/Wył.: ""
+*pl.ImageRotation True/Wł.: ""
+
+
+*pl.Translation ColorBalanceGroup/Balans kolorów: ""
+*pl.Translation RIColorDensityBlackLow/Małe zaczernienie (K): ""
+*pl.RIColorDensityBlackLow 3/Ciemniej (+3): ""
+*pl.RIColorDensityBlackLow 2/Ciemniej (+2): ""
+*pl.RIColorDensityBlackLow 1/Ciemniej (+1): ""
+*pl.RIColorDensityBlackLow 0/Normalny (0): ""
+*pl.RIColorDensityBlackLow -1/Jaśniej (-1): ""
+*pl.RIColorDensityBlackLow -2/Jaśniej (-2): ""
+*pl.RIColorDensityBlackLow -3/Jaśniej (-3): ""
+*pl.Translation RIColorDensityBlackMid/Średnie zaczernienie (K): ""
+*pl.RIColorDensityBlackMid 3/Ciemniej (+3): ""
+*pl.RIColorDensityBlackMid 2/Ciemniej (+2): ""
+*pl.RIColorDensityBlackMid 1/Ciemniej (+1): ""
+*pl.RIColorDensityBlackMid 0/Normalny (0): ""
+*pl.RIColorDensityBlackMid -1/Jaśniej (-1): ""
+*pl.RIColorDensityBlackMid -2/Jaśniej (-2): ""
+*pl.RIColorDensityBlackMid -3/Jaśniej (-3): ""
+*pl.Translation RIColorDensityBlackHigh/Duże zaczernienie (K): ""
+*pl.RIColorDensityBlackHigh 3/Ciemniej (+3): ""
+*pl.RIColorDensityBlackHigh 2/Ciemniej (+2): ""
+*pl.RIColorDensityBlackHigh 1/Ciemniej (+1): ""
+*pl.RIColorDensityBlackHigh 0/Normalny (0): ""
+*pl.RIColorDensityBlackHigh -1/Jaśniej (-1): ""
+*pl.RIColorDensityBlackHigh -2/Jaśniej (-2): ""
+*pl.RIColorDensityBlackHigh -3/Jaśniej (-3): ""
+
+*pl.Translation AdvancedMedia/Obsługa papieru: ""
+*pl.Translation Collate/Ułożone: ""
+*pl.Collate False/Wył.: ""
+*pl.Collate True/Wł.: ""
+
+*pl.Translation MediaType/Typ papieru: ""
+*pl.MediaType Plain/Zwykły: ""
+*pl.MediaType PlainThick/Gruby zwykły: ""
+*pl.MediaType PlainThin/Cienki paper: ""
+*pl.MediaType Label/Etykieta: ""
+*pl.MediaType Recycled/Wtór. przetw.: ""
+
+
+*pl.Translation PrinterFunction/Opcje charakterystyczne dla drukarki: ""
+*pl.Translation RIsaveBlankSheet/Pomiń puste strony: ""
+*pl.RIsaveBlankSheet False/Wył.: ""
+*pl.RIsaveBlankSheet True/Wł.: ""
+
+
+*% === Czech ===
+*cs.Translation PageSize/Formát papíru: ""
+*cs.PageSize A4/A4: ""
+*cs.PageSize A5/A5: ""
+*cs.PageSize A6/A6: ""
+*cs.PageSize B5/JIS B5: ""
+*cs.PageSize B6/JIS B6: ""
+*cs.PageSize Letter/US Letter: ""
+*cs.PageSize Executive/Executive: ""
+*cs.PageSize 16K/16K: ""
+*cs.PageSize Legal/Legal: ""
+
+
+*cs.Translation PageRegion/Formát papíru: ""
+*cs.PageRegion A4/A4: ""
+*cs.PageRegion A5/A5: ""
+*cs.PageRegion A6/A6: ""
+*cs.PageRegion B5/JIS B5: ""
+*cs.PageRegion B6/JIS B6: ""
+*cs.PageRegion Letter/US Letter: ""
+*cs.PageRegion Executive/Executive: ""
+*cs.PageRegion 16K/16K: ""
+*cs.PageRegion Legal/Legal: ""
+
+*cs.Translation Graphics/Podrob. nastavení: ""
+*cs.Translation ColorModel/Output Color: ""
+*cs.ColorModel Gray/Black: ""
+
+
+*cs.Translation DrvResolution/Kvalita obrazu: ""
+*cs.DrvResolution 600dpi/600DPI: ""
+*cs.DrvResolution 1200dpi/1200DPI: ""
+
+*cs.Translation DrvDuplex/Duplex: ""
+*cs.DrvDuplex None/1stranný tisk: ""
+*cs.DrvDuplex DrvDuplexNoTumble/Přetočit po délce: ""
+*cs.DrvDuplex DrvDuplexTumble/Přetočit po šířce: ""
+
+
+*cs.Translation StpBrightness/Jas: ""
+
+*cs.Translation TonerMode/Režim úspory toneru: ""
+*cs.TonerMode 0/Vyp.: ""
+*cs.TonerMode 1/Zap.: ""
+
+
+*cs.Translation ImageRotation/Otočení obrazu: ""
+*cs.ImageRotation False/Vyp.: ""
+*cs.ImageRotation True/Zap.: ""
+
+
+*cs.Translation ColorBalanceGroup/Vyvážení barev: ""
+*cs.Translation RIColorDensityBlackLow/Nízká denzita (K): ""
+*cs.RIColorDensityBlackLow 3/Tmavší (+3): ""
+*cs.RIColorDensityBlackLow 2/Tmavší (+2): ""
+*cs.RIColorDensityBlackLow 1/Tmavší (+1): ""
+*cs.RIColorDensityBlackLow 0/Normální (0): ""
+*cs.RIColorDensityBlackLow -1/Světlejší (-1): ""
+*cs.RIColorDensityBlackLow -2/Světlejší (-2): ""
+*cs.RIColorDensityBlackLow -3/Světlejší (-3): ""
+*cs.Translation RIColorDensityBlackMid/Střední denzita (K): ""
+*cs.RIColorDensityBlackMid 3/Tmavší (+3): ""
+*cs.RIColorDensityBlackMid 2/Tmavší (+2): ""
+*cs.RIColorDensityBlackMid 1/Tmavší (+1): ""
+*cs.RIColorDensityBlackMid 0/Normální (0): ""
+*cs.RIColorDensityBlackMid -1/Světlejší (-1): ""
+*cs.RIColorDensityBlackMid -2/Světlejší (-2): ""
+*cs.RIColorDensityBlackMid -3/Světlejší (-3): ""
+*cs.Translation RIColorDensityBlackHigh/Vysoká denzita (K): ""
+*cs.RIColorDensityBlackHigh 3/Tmavší (+3): ""
+*cs.RIColorDensityBlackHigh 2/Tmavší (+2): ""
+*cs.RIColorDensityBlackHigh 1/Tmavší (+1): ""
+*cs.RIColorDensityBlackHigh 0/Normální (0): ""
+*cs.RIColorDensityBlackHigh -1/Světlejší (-1): ""
+*cs.RIColorDensityBlackHigh -2/Světlejší (-2): ""
+*cs.RIColorDensityBlackHigh -3/Světlejší (-3): ""
+
+*cs.Translation AdvancedMedia/Manipulace s papírem: ""
+*cs.Translation Collate/Tříděné: ""
+*cs.Collate False/Vyp.: ""
+*cs.Collate True/Zap.: ""
+
+*cs.Translation MediaType/Typ papíru: ""
+*cs.MediaType Plain/Obyčejný: ""
+*cs.MediaType PlainThick/Obyč. silný: ""
+*cs.MediaType PlainThin/Tenký papír: ""
+*cs.MediaType Label/Štítek: ""
+*cs.MediaType Recycled/Recyklovaný: ""
+
+
+*cs.Translation PrinterFunction/Specifické možnosti tiskárny: ""
+*cs.Translation RIsaveBlankSheet/Přeskočit prázdné strany: ""
+*cs.RIsaveBlankSheet False/Vyp.: ""
+*cs.RIsaveBlankSheet True/Zap.: ""
+
+
+*% === Hungarian ===
+*hu.Translation PageSize/Paperikoko: ""
+*hu.PageSize A4/A4: ""
+*hu.PageSize A5/A5: ""
+*hu.PageSize A6/A6: ""
+*hu.PageSize B5/JIS B5: ""
+*hu.PageSize B6/JIS B6: ""
+*hu.PageSize Letter/US Letter: ""
+*hu.PageSize Executive/Executive: ""
+*hu.PageSize 16K/16K: ""
+*hu.PageSize Legal/Legal: ""
+
+
+*hu.Translation PageRegion/Paperikoko: ""
+*hu.PageRegion A4/A4: ""
+*hu.PageRegion A5/A5: ""
+*hu.PageRegion A6/A6: ""
+*hu.PageRegion B5/JIS B5: ""
+*hu.PageRegion B6/JIS B6: ""
+*hu.PageRegion Letter/US Letter: ""
+*hu.PageRegion Executive/Executive: ""
+*hu.PageRegion 16K/16K: ""
+*hu.PageRegion Legal/Legal: ""
+
+*hu.Translation Graphics/Részletes beállítások: ""
+*hu.Translation ColorModel/Output Color: ""
+*hu.ColorModel Gray/Black: ""
+
+
+*hu.Translation DrvResolution/Képminőség: ""
+*hu.DrvResolution 600dpi/600DPI: ""
+*hu.DrvResolution 1200dpi/1200DPI: ""
+
+*hu.Translation DrvDuplex/Kétoldalas: ""
+*hu.DrvDuplex None/1 oldalas nyomtatás: ""
+*hu.DrvDuplex DrvDuplexNoTumble/Átfordítás hosszú él mentén: ""
+*hu.DrvDuplex DrvDuplexTumble/Átfordítás rövid él mentén: ""
+
+
+*hu.Translation StpBrightness/Világosság: ""
+
+*hu.Translation TonerMode/Festéktakarékos üzemmód: ""
+*hu.TonerMode 0/Ki: ""
+*hu.TonerMode 1/Be: ""
+
+
+*hu.Translation ImageRotation/Képelforgatás: ""
+*hu.ImageRotation False/Ki: ""
+*hu.ImageRotation True/Be: ""
+
+
+*hu.Translation ColorBalanceGroup/Színegyensúly: ""
+*hu.Translation RIColorDensityBlackLow/Kis fedettség (K): ""
+*hu.RIColorDensityBlackLow 3/Sötétebb (+3): ""
+*hu.RIColorDensityBlackLow 2/Sötétebb (+2): ""
+*hu.RIColorDensityBlackLow 1/Sötétebb (+1): ""
+*hu.RIColorDensityBlackLow 0/Normál (0): ""
+*hu.RIColorDensityBlackLow -1/Világosabb (-1): ""
+*hu.RIColorDensityBlackLow -2/Világosabb (-2): ""
+*hu.RIColorDensityBlackLow -3/Világosabb (-3): ""
+*hu.Translation RIColorDensityBlackMid/Közepes fedettség (K): ""
+*hu.RIColorDensityBlackMid 3/Sötétebb (+3): ""
+*hu.RIColorDensityBlackMid 2/Sötétebb (+2): ""
+*hu.RIColorDensityBlackMid 1/Sötétebb (+1): ""
+*hu.RIColorDensityBlackMid 0/Normál (0): ""
+*hu.RIColorDensityBlackMid -1/Világosabb (-1): ""
+*hu.RIColorDensityBlackMid -2/Világosabb (-2): ""
+*hu.RIColorDensityBlackMid -3/Világosabb (-3): ""
+*hu.Translation RIColorDensityBlackHigh/Nagy fedettség (K): ""
+*hu.RIColorDensityBlackHigh 3/Sötétebb (+3): ""
+*hu.RIColorDensityBlackHigh 2/Sötétebb (+2): ""
+*hu.RIColorDensityBlackHigh 1/Sötétebb (+1): ""
+*hu.RIColorDensityBlackHigh 0/Normál (0): ""
+*hu.RIColorDensityBlackHigh -1/Világosabb (-1): ""
+*hu.RIColorDensityBlackHigh -2/Világosabb (-2): ""
+*hu.RIColorDensityBlackHigh -3/Világosabb (-3): ""
+
+*hu.Translation AdvancedMedia/Papírkezelés: ""
+*hu.Translation Collate/Szortírozott: ""
+*hu.Collate False/Ki: ""
+*hu.Collate True/Be: ""
+
+*hu.Translation MediaType/Papírtípus: ""
+*hu.MediaType Plain/Sima: ""
+*hu.MediaType PlainThick/Sima vastag: ""
+*hu.MediaType PlainThin/Vékony papír: ""
+*hu.MediaType Label/Címke: ""
+*hu.MediaType Recycled/Újrahasznosított: ""
+
+
+*hu.Translation PrinterFunction/Nyomtatóspecifikus beállítások: ""
+*hu.Translation RIsaveBlankSheet/Üres oldalak kihagyása: ""
+*hu.RIsaveBlankSheet False/Ki: ""
+*hu.RIsaveBlankSheet True/Be: ""
+
+
+*% === Greek ===
+*el.Translation PageSize/Μέγεθος χαρτιού: ""
+*el.PageSize A4/A4: ""
+*el.PageSize A5/A5: ""
+*el.PageSize A6/A6: ""
+*el.PageSize B5/JIS B5: ""
+*el.PageSize B6/JIS B6: ""
+*el.PageSize Letter/US Letter: ""
+*el.PageSize Executive/Executive: ""
+*el.PageSize 16K/16K: ""
+*el.PageSize Legal/Legal: ""
+
+
+*el.Translation PageRegion/Μέγεθος χαρτιού: ""
+*el.PageRegion A4/A4: ""
+*el.PageRegion A5/A5: ""
+*el.PageRegion A6/A6: ""
+*el.PageRegion B5/JIS B5: ""
+*el.PageRegion B6/JIS B6: ""
+*el.PageRegion Letter/US Letter: ""
+*el.PageRegion Executive/Executive: ""
+*el.PageRegion 16K/16K: ""
+*el.PageRegion Legal/Legal: ""
+
+*el.Translation Graphics/Αναλυτικές ρυθμίσεις: ""
+*el.Translation ColorModel/Output Color: ""
+*el.ColorModel Gray/Black: ""
+
+
+*el.Translation DrvResolution/Ποιότητα εικόνας: ""
+*el.DrvResolution 600dpi/600DPI: ""
+*el.DrvResolution 1200dpi/1200DPI: ""
+
+*el.Translation DrvDuplex/Duplex: ""
+*el.DrvDuplex None/Εκτύπωση 1 όψης: ""
+*el.DrvDuplex DrvDuplexNoTumble/Αναστροφή στη μεγάλη πλευρά: ""
+*el.DrvDuplex DrvDuplexTumble/Αναστροφή στη μικρή πλευρά: ""
+
+
+*el.Translation StpBrightness/Φωτεινότητα: ""
+
+*el.Translation TonerMode/Λειτουργία εξοικονόμησης γραφίτη: ""
+*el.TonerMode 0/Όχι: ""
+*el.TonerMode 1/Ναι: ""
+
+
+*el.Translation ImageRotation/Περιστροφή εικόνας: ""
+*el.ImageRotation False/Όχι: ""
+*el.ImageRotation True/Ναι: ""
+
+
+*el.Translation ColorBalanceGroup/Ισορροπία χρωμάτων: ""
+*el.Translation RIColorDensityBlackLow/Χαμηλή πυκνότητα (K): ""
+*el.RIColorDensityBlackLow 3/Πιο σκούρο (+3): ""
+*el.RIColorDensityBlackLow 2/Πιο σκούρο (+2): ""
+*el.RIColorDensityBlackLow 1/Πιο σκούρο (+1): ""
+*el.RIColorDensityBlackLow 0/Κανονικό (0): ""
+*el.RIColorDensityBlackLow -1/Πιο φωτεινό (-1): ""
+*el.RIColorDensityBlackLow -2/Πιο φωτεινό (-2): ""
+*el.RIColorDensityBlackLow -3/Πιο φωτεινό (-3): ""
+*el.Translation RIColorDensityBlackMid/Μέτρια πυκνότητα (K): ""
+*el.RIColorDensityBlackMid 3/Πιο σκούρο (+3): ""
+*el.RIColorDensityBlackMid 2/Πιο σκούρο (+2): ""
+*el.RIColorDensityBlackMid 1/Πιο σκούρο (+1): ""
+*el.RIColorDensityBlackMid 0/Κανονικό (0): ""
+*el.RIColorDensityBlackMid -1/Πιο φωτεινό (-1): ""
+*el.RIColorDensityBlackMid -2/Πιο φωτεινό (-2): ""
+*el.RIColorDensityBlackMid -3/Πιο φωτεινό (-3): ""
+*el.Translation RIColorDensityBlackHigh/Υψηλή πυκνότητα (K): ""
+*el.RIColorDensityBlackHigh 3/Πιο σκούρο (+3): ""
+*el.RIColorDensityBlackHigh 2/Πιο σκούρο (+2): ""
+*el.RIColorDensityBlackHigh 1/Πιο σκούρο (+1): ""
+*el.RIColorDensityBlackHigh 0/Κανονικό (0): ""
+*el.RIColorDensityBlackHigh -1/Πιο φωτεινό (-1): ""
+*el.RIColorDensityBlackHigh -2/Πιο φωτεινό (-2): ""
+*el.RIColorDensityBlackHigh -3/Πιο φωτεινό (-3): ""
+
+*el.Translation AdvancedMedia/Χειρισμός χαρτιού: ""
+*el.Translation Collate/Με ταξινόμηση: ""
+*el.Collate False/Όχι: ""
+*el.Collate True/Ναι: ""
+
+*el.Translation MediaType/Είδος χαρτιού: ""
+*el.MediaType Plain/Κοινό: ""
+*el.MediaType PlainThick/Κοινό χοντρό: ""
+*el.MediaType PlainThin/Λεπτό χαρτί: ""
+*el.MediaType Label/Ετικέτα: ""
+*el.MediaType Recycled/Ανακυκλωμένο: ""
+
+
+*el.Translation PrinterFunction/Ειδικές επιλογές εκτυπωτή: ""
+*el.Translation RIsaveBlankSheet/Παράλειψη κενών σελίδων: ""
+*el.RIsaveBlankSheet False/Όχι: ""
+*el.RIsaveBlankSheet True/Ναι: ""
+
+
+*% === Finnish ===
+*fi.Translation PageSize/Paperikoko: ""
+*fi.PageSize A4/A4: ""
+*fi.PageSize A5/A5: ""
+*fi.PageSize A6/A6: ""
+*fi.PageSize B5/JIS B5: ""
+*fi.PageSize B6/JIS B6: ""
+*fi.PageSize Letter/US Letter: ""
+*fi.PageSize Executive/Executive: ""
+*fi.PageSize 16K/16K: ""
+*fi.PageSize Legal/Legal: ""
+
+
+*fi.Translation PageRegion/Paperikoko: ""
+*fi.PageRegion A4/A4: ""
+*fi.PageRegion A5/A5: ""
+*fi.PageRegion A6/A6: ""
+*fi.PageRegion B5/JIS B5: ""
+*fi.PageRegion B6/JIS B6: ""
+*fi.PageRegion Letter/US Letter: ""
+*fi.PageRegion Executive/Executive: ""
+*fi.PageRegion 16K/16K: ""
+*fi.PageRegion Legal/Legal: ""
+
+*fi.Translation Graphics/Yksityiskohtaiset asetukset: ""
+*fi.Translation ColorModel/Output Color: ""
+*fi.ColorModel Gray/Black: ""
+
+
+*fi.Translation DrvResolution/Kuvalaatu: ""
+*fi.DrvResolution 600dpi/600DPI: ""
+*fi.DrvResolution 1200dpi/1200DPI: ""
+
+*fi.Translation DrvDuplex/2-puolinen: ""
+*fi.DrvDuplex None/1-puolinen tulostus: ""
+*fi.DrvDuplex DrvDuplexNoTumble/Käännä pitkän sivun suuntaan: ""
+*fi.DrvDuplex DrvDuplexTumble/Käännä lyhyen sivun suuntaan: ""
+
+
+*fi.Translation StpBrightness/Kirkkaus: ""
+
+*fi.Translation TonerMode/Värinsäästötila: ""
+*fi.TonerMode 0/Ei: ""
+*fi.TonerMode 1/Kyllä: ""
+
+
+*fi.Translation ImageRotation/Kuvan kääntö: ""
+*fi.ImageRotation False/Ei: ""
+*fi.ImageRotation True/Kyllä: ""
+
+
+*fi.Translation ColorBalanceGroup/Väritasapaino: ""
+*fi.Translation RIColorDensityBlackLow/Alhainen tummuus (K): ""
+*fi.RIColorDensityBlackLow 3/Tummempi (+3): ""
+*fi.RIColorDensityBlackLow 2/Tummempi (+2): ""
+*fi.RIColorDensityBlackLow 1/Tummempi (+1): ""
+*fi.RIColorDensityBlackLow 0/Normaali (0): ""
+*fi.RIColorDensityBlackLow -1/Vaaleampi  (-1): ""
+*fi.RIColorDensityBlackLow -2/Vaaleampi  (-2): ""
+*fi.RIColorDensityBlackLow -3/Vaaleampi  (-3): ""
+*fi.Translation RIColorDensityBlackMid/Keskitason tummuus (K): ""
+*fi.RIColorDensityBlackMid 3/Tummempi (+3): ""
+*fi.RIColorDensityBlackMid 2/Tummempi (+2): ""
+*fi.RIColorDensityBlackMid 1/Tummempi (+1): ""
+*fi.RIColorDensityBlackMid 0/Normaali (0): ""
+*fi.RIColorDensityBlackMid -1/Vaaleampi  (-1): ""
+*fi.RIColorDensityBlackMid -2/Vaaleampi  (-2): ""
+*fi.RIColorDensityBlackMid -3/Vaaleampi  (-3): ""
+*fi.Translation RIColorDensityBlackHigh/Korkea tummuus (K): ""
+*fi.RIColorDensityBlackHigh 3/Tummempi (+3): ""
+*fi.RIColorDensityBlackHigh 2/Tummempi (+2): ""
+*fi.RIColorDensityBlackHigh 1/Tummempi (+1): ""
+*fi.RIColorDensityBlackHigh 0/Normaali (0): ""
+*fi.RIColorDensityBlackHigh -1/Vaaleampi  (-1): ""
+*fi.RIColorDensityBlackHigh -2/Vaaleampi  (-2): ""
+*fi.RIColorDensityBlackHigh -3/Vaaleampi  (-3): ""
+
+*fi.Translation AdvancedMedia/Paperin käsittely: ""
+*fi.Translation Collate/Lajittelu: ""
+*fi.Collate False/Ei: ""
+*fi.Collate True/Kyllä: ""
+
+*fi.Translation MediaType/Paperin tyyppi: ""
+*fi.MediaType Plain/Tavallinen: ""
+*fi.MediaType PlainThick/Tavallinen paksu: ""
+*fi.MediaType PlainThin/Ohut paperi: ""
+*fi.MediaType Label/Tarra: ""
+*fi.MediaType Recycled/Uusio: ""
+
+
+*fi.Translation PrinterFunction/Tulostinkohtaiset valinnat: ""
+*fi.Translation RIsaveBlankSheet/Ohita tyhjät sivut: ""
+*fi.RIsaveBlankSheet False/Ei: ""
+*fi.RIsaveBlankSheet True/Kyllä: ""
+
+
+*% === Catalan ===
+*ca.Translation PageSize/Mida del paper: ""
+*ca.PageSize A4/A4: ""
+*ca.PageSize A5/A5: ""
+*ca.PageSize A6/A6: ""
+*ca.PageSize B5/JIS B5: ""
+*ca.PageSize B6/JIS B6: ""
+*ca.PageSize Letter/US Letter: ""
+*ca.PageSize Executive/Executive: ""
+*ca.PageSize 16K/16K: ""
+*ca.PageSize Legal/Legal: ""
+
+
+*ca.Translation PageRegion/Mida del paper: ""
+*ca.PageRegion A4/A4: ""
+*ca.PageRegion A5/A5: ""
+*ca.PageRegion A6/A6: ""
+*ca.PageRegion B5/JIS B5: ""
+*ca.PageRegion B6/JIS B6: ""
+*ca.PageRegion Letter/US Letter: ""
+*ca.PageRegion Executive/Executive: ""
+*ca.PageRegion 16K/16K: ""
+*ca.PageRegion Legal/Legal: ""
+
+*ca.Translation Graphics/Configuració detallada: ""
+*ca.Translation ColorModel/Output Color: ""
+*ca.ColorModel Gray/Black: ""
+
+
+*ca.Translation DrvResolution/Qualitat d'imatge: ""
+*ca.DrvResolution 600dpi/600DPI: ""
+*ca.DrvResolution 1200dpi/1200DPI: ""
+
+*ca.Translation DrvDuplex/Dúplex: ""
+*ca.DrvDuplex None/Impressió a una cara: ""
+*ca.DrvDuplex DrvDuplexNoTumble/Capgira per la vora llarga: ""
+*ca.DrvDuplex DrvDuplexTumble/Capgira per la vora curta: ""
+
+
+*ca.Translation StpBrightness/Brillantor: ""
+
+*ca.Translation TonerMode/Mode d'estalvi de tòner: ""
+*ca.TonerMode 0/Desactivat: ""
+*ca.TonerMode 1/Activat: ""
+
+
+*ca.Translation ImageRotation/Rotació d'imatge: ""
+*ca.ImageRotation False/Desactivat: ""
+*ca.ImageRotation True/Activat: ""
+
+
+*ca.Translation ColorBalanceGroup/Balanç del color: ""
+*ca.Translation RIColorDensityBlackLow/Densitat baixa (K): ""
+*ca.RIColorDensityBlackLow 3/Més fosc (+3): ""
+*ca.RIColorDensityBlackLow 2/Més fosc (+2): ""
+*ca.RIColorDensityBlackLow 1/Més fosc (+1): ""
+*ca.RIColorDensityBlackLow 0/Normal (0): ""
+*ca.RIColorDensityBlackLow -1/Més clar (-1): ""
+*ca.RIColorDensityBlackLow -2/Més clar (-2): ""
+*ca.RIColorDensityBlackLow -3/Més clar (-3): ""
+*ca.Translation RIColorDensityBlackMid/Densitat mitja (K): ""
+*ca.RIColorDensityBlackMid 3/Més fosc (+3): ""
+*ca.RIColorDensityBlackMid 2/Més fosc (+2): ""
+*ca.RIColorDensityBlackMid 1/Més fosc (+1): ""
+*ca.RIColorDensityBlackMid 0/Normal (0): ""
+*ca.RIColorDensityBlackMid -1/Més clar (-1): ""
+*ca.RIColorDensityBlackMid -2/Més clar (-2): ""
+*ca.RIColorDensityBlackMid -3/Més clar (-3): ""
+*ca.Translation RIColorDensityBlackHigh/Densitat alta (K): ""
+*ca.RIColorDensityBlackHigh 3/Més fosc (+3): ""
+*ca.RIColorDensityBlackHigh 2/Més fosc (+2): ""
+*ca.RIColorDensityBlackHigh 1/Més fosc (+1): ""
+*ca.RIColorDensityBlackHigh 0/Normal (0): ""
+*ca.RIColorDensityBlackHigh -1/Més clar (-1): ""
+*ca.RIColorDensityBlackHigh -2/Més clar (-2): ""
+*ca.RIColorDensityBlackHigh -3/Més clar (-3): ""
+
+*ca.Translation AdvancedMedia/Manipulació del paper: ""
+*ca.Translation Collate/Intercala: ""
+*ca.Collate False/Desactivat: ""
+*ca.Collate True/Activat: ""
+
+*ca.Translation MediaType/Tipus de paper: ""
+*ca.MediaType Plain/Paper normal: ""
+*ca.MediaType PlainThick/Paper gruixut: ""
+*ca.MediaType PlainThin/Paper fi: ""
+*ca.MediaType Label/Etiqueta: ""
+*ca.MediaType Recycled/Paper reciclat: ""
+
+
+*ca.Translation PrinterFunction/Opcions específiques de la impressora: ""
+*ca.Translation RIsaveBlankSheet/Omet les pàgines en blanc: ""
+*ca.RIsaveBlankSheet False/Desactivat: ""
+*ca.RIsaveBlankSheet True/Activat: ""
+
+*% === Arabic ===
+*ar.Translation PageSize/حجم الوسائط: ""
+*ar.PageSize A4/A4: ""
+*ar.PageSize A5/A5: ""
+*ar.PageSize A6/A6: ""
+*ar.PageSize B5/JIS B5: ""
+*ar.PageSize B6/JIS B6: ""
+*ar.PageSize Letter/US Letter: ""
+*ar.PageSize Executive/Executive: ""
+*ar.PageSize 16K/16K: ""
+*ar.PageSize Legal/قانوني: ""
+
+
+*ar.Translation PageRegion/حجم الوسائط: ""
+*ar.PageRegion A4/A4: ""
+*ar.PageRegion A5/A5: ""
+*ar.PageRegion A6/A6: ""
+*ar.PageRegion B5/JIS B5: ""
+*ar.PageRegion B6/JIS B6: ""
+*ar.PageRegion Letter/US Letter: ""
+*ar.PageRegion Executive/Executive: ""
+*ar.PageRegion 16K/16K: ""
+*ar.PageRegion Legal/قانوني: ""
+
+*ar.Translation Graphics/إعدادات تفصيلية: ""
+*ar.Translation ColorModel/Output Color: ""
+*ar.ColorModel Gray/Black: ""
+
+
+*ar.Translation DrvResolution/جودة الصورة: ""
+*ar.DrvResolution 600dpi/600DPI: ""
+*ar.DrvResolution 1200dpi/1200DPI: ""
+
+*ar.Translation DrvDuplex/طباعة مزدوجة: ""
+*ar.DrvDuplex None/طباعة على وجه واحد: ""
+*ar.DrvDuplex DrvDuplexNoTumble/قلب على الحافة الطويلة: ""
+*ar.DrvDuplex DrvDuplexTumble/قلب على الحافة القصيرة: ""
+
+
+*ar.Translation StpBrightness/السطوع: ""
+
+*ar.Translation TonerMode/وضع توفير الحبر: ""
+*ar.TonerMode 0/إيقاف: ""
+*ar.TonerMode 1/تشغيل: ""
+
+
+*ar.Translation ImageRotation/تدوير الصورة: ""
+*ar.ImageRotation False/إيقاف: ""
+*ar.ImageRotation True/تشغيل: ""
+
+
+*ar.Translation ColorBalanceGroup/توازن اللون: ""
+*ar.Translation RIColorDensityBlackLow/(K) كثافة منخفضة: ""
+*ar.RIColorDensityBlackLow 3/(+أدكن (3: ""
+*ar.RIColorDensityBlackLow 2/(+أدكن (2: ""
+*ar.RIColorDensityBlackLow 1/(+أدكن (1: ""
+*ar.RIColorDensityBlackLow 0/(عادي (0: ""
+*ar.RIColorDensityBlackLow -1/(-أفتح (1: ""
+*ar.RIColorDensityBlackLow -2/(-أفتح (2: ""
+*ar.RIColorDensityBlackLow -3/(-أفتح (3: ""
+*ar.Translation RIColorDensityBlackMid/(K) كثافة متوسطة: ""
+*ar.RIColorDensityBlackMid 3/(+أدكن (3: ""
+*ar.RIColorDensityBlackMid 2/(+أدكن (2: ""
+*ar.RIColorDensityBlackMid 1/(+أدكن (1: ""
+*ar.RIColorDensityBlackMid 0/(عادي (0: ""
+*ar.RIColorDensityBlackMid -1/(-أفتح (1: ""
+*ar.RIColorDensityBlackMid -2/(-أفتح (2: ""
+*ar.RIColorDensityBlackMid -3/(-أفتح (3: ""
+*ar.Translation RIColorDensityBlackHigh/(K) كثافة مرتفعة: ""
+*ar.RIColorDensityBlackHigh 3/(+أدكن (3: ""
+*ar.RIColorDensityBlackHigh 2/(+أدكن (2: ""
+*ar.RIColorDensityBlackHigh 1/(+أدكن (1: ""
+*ar.RIColorDensityBlackHigh 0/(عادي (0: ""
+*ar.RIColorDensityBlackHigh -1/(-أفتح (1: ""
+*ar.RIColorDensityBlackHigh -2/(-أفتح (2: ""
+*ar.RIColorDensityBlackHigh -3/(-أفتح (3: ""
+
+*ar.Translation AdvancedMedia/مناولة الورق: ""
+*ar.Translation Collate/ترتيب: ""
+*ar.Collate False/إيقاف: ""
+*ar.Collate True/تشغيل: ""
+
+*ar.Translation MediaType/نوع الورق: ""
+*ar.MediaType Plain/ورق عادي: ""
+*ar.MediaType PlainThick/ورق سميك: ""
+*ar.MediaType PlainThin/ورق رقيق: ""
+*ar.MediaType Label/بطاقة: ""
+*ar.MediaType Recycled/ورق مُعاد تدويره: ""
+
+
+*ar.Translation PrinterFunction/خيارات خاصة الطابعة: ""
+*ar.Translation RIsaveBlankSheet/تخطي الصفحات الفارغة: ""
+*ar.RIsaveBlankSheet False/إيقاف: ""
+*ar.RIsaveBlankSheet True/تشغيل: ""
+
+
+*% === Bengali ===
+*bn.Translation PageSize/মাধ্যমের আকার: ""
+*bn.PageSize A4/A4: ""
+*bn.PageSize A5/A5: ""
+*bn.PageSize A6/A6: ""
+*bn.PageSize B5/JIS B5: ""
+*bn.PageSize B6/JIS B6: ""
+*bn.PageSize Letter/চিঠি: ""
+*bn.PageSize Executive/কার্যনির্বাহী: ""
+*bn.PageSize 16K/16K: ""
+*bn.PageSize Legal/লিগ্যাল: ""
+
+
+*bn.Translation PageRegion/মাধ্যমের আকার: ""
+*bn.PageRegion A4/A4: ""
+*bn.PageRegion A5/A5: ""
+*bn.PageRegion A6/A6: ""
+*bn.PageRegion B5/JIS B5: ""
+*bn.PageRegion B6/JIS B6: ""
+*bn.PageRegion Letter/চিঠি: ""
+*bn.PageRegion Executive/কার্যনির্বাহী: ""
+*bn.PageRegion 16K/16K: ""
+*bn.PageRegion Legal/লিগ্যাল: ""
+
+*bn.Translation Graphics/বিস্তারিত সেটিংস: ""
+*bn.Translation ColorModel/Output Color: ""
+*bn.ColorModel Gray/Black: ""
+
+
+*bn.Translation DrvResolution/ছবির মান: ""
+*bn.DrvResolution 600dpi/600DPI: ""
+*bn.DrvResolution 1200dpi/1200DPI: ""
+
+*bn.Translation DrvDuplex/দ্বৈত: ""
+*bn.DrvDuplex None/1 পার্শ্বযুক্ত প্রিন্ট: ""
+*bn.DrvDuplex DrvDuplexNoTumble/লম্বা কিনারা বরাবর পাল্টান: ""
+*bn.DrvDuplex DrvDuplexTumble/ছোট কিনারা বরাবর পাল্টান: ""
+
+
+*bn.Translation StpBrightness/উজ্জ্বলতা: ""
+
+*bn.Translation TonerMode/টোনার সেভ মোড: ""
+*bn.TonerMode 0/অফ: ""
+*bn.TonerMode 1/উপর: ""
+
+
+*bn.Translation ImageRotation/চিত্র ঘূর্ণন: ""
+*bn.ImageRotation False/অফ: ""
+*bn.ImageRotation True/উপর: ""
+
+
+*bn.Translation ColorBalanceGroup/রঙের ভারসাম্য: ""
+*bn.Translation RIColorDensityBlackLow/কম ঘনত্বের (K): ""
+*bn.RIColorDensityBlackLow 3/তুলনামূলক গাঢ় (+3): ""
+*bn.RIColorDensityBlackLow 2/তুলনামূলক গাঢ় (+2): ""
+*bn.RIColorDensityBlackLow 1/তুলনামূলক গাঢ় (+1): ""
+*bn.RIColorDensityBlackLow 0/সাধারণ (0): ""
+*bn.RIColorDensityBlackLow -1/তুলনামূলক হালকা (-1): ""
+*bn.RIColorDensityBlackLow -2/তুলনামূলক হালকা (-2): ""
+*bn.RIColorDensityBlackLow -3/তুলনামূলক হালকা (-3): ""
+*bn.Translation RIColorDensityBlackMid/মাঝারি ঘনত্বের (K): ""
+*bn.RIColorDensityBlackMid 3/তুলনামূলক গাঢ় (+3): ""
+*bn.RIColorDensityBlackMid 2/তুলনামূলক গাঢ় (+2): ""
+*bn.RIColorDensityBlackMid 1/তুলনামূলক গাঢ় (+1): ""
+*bn.RIColorDensityBlackMid 0/সাধারণ (0): ""
+*bn.RIColorDensityBlackMid -1/তুলনামূলক হালকা (-1): ""
+*bn.RIColorDensityBlackMid -2/তুলনামূলক হালকা (-2): ""
+*bn.RIColorDensityBlackMid -3/তুলনামূলক হালকা (-3): ""
+*bn.Translation RIColorDensityBlackHigh/উচ্চ ঘনত্বের (K): ""
+*bn.RIColorDensityBlackHigh 3/তুলনামূলক গাঢ় (+3): ""
+*bn.RIColorDensityBlackHigh 2/তুলনামূলক গাঢ় (+2): ""
+*bn.RIColorDensityBlackHigh 1/তুলনামূলক গাঢ় (+1): ""
+*bn.RIColorDensityBlackHigh 0/সাধারণ (0): ""
+*bn.RIColorDensityBlackHigh -1/তুলনামূলক হালকা (-1): ""
+*bn.RIColorDensityBlackHigh -2/তুলনামূলক হালকা (-2): ""
+*bn.RIColorDensityBlackHigh -3/তুলনামূলক হালকা (-3): ""
+
+*bn.Translation AdvancedMedia/কাগজ দেওয়া নেওয়া করা: ""
+*bn.Translation Collate/কোলেট: ""
+*bn.Collate False/অফ: ""
+*bn.Collate True/উপর: ""
+
+*bn.Translation MediaType/কাগজের ধরন: ""
+*bn.MediaType Plain/খালি কাগজ: ""
+*bn.MediaType PlainThick/পুরু কাগজ: ""
+*bn.MediaType PlainThin/পাতলা কাগজ: ""
+*bn.MediaType Label/লেবেল: ""
+*bn.MediaType Recycled/পুনর্ব্যবহৃত কাগজ: ""
+
+
+*bn.Translation PrinterFunction/প্রিন্টার অপশন: ""
+*bn.Translation RIsaveBlankSheet/ফাঁকা পাতা বাদ দিয়ে যাওয়া: ""
+*bn.RIsaveBlankSheet False/অফ: ""
+*bn.RIsaveBlankSheet True/উপর: ""
+
+
+*% === Hindi ===
+*hi.Translation PageSize/मीडिया आकार: ""
+*hi.PageSize A4/A4: ""
+*hi.PageSize A5/A5: ""
+*hi.PageSize A6/A6: ""
+*hi.PageSize B5/JIS B5: ""
+*hi.PageSize B6/JIS B6: ""
+*hi.PageSize Letter/पत्र: ""
+*hi.PageSize Executive/एक्ज़ीक्यूटिव: ""
+*hi.PageSize 16K/16K: ""
+*hi.PageSize Legal/लीगल: ""
+
+
+*hi.Translation PageRegion/मीडिया आकार: ""
+*hi.PageRegion A4/A4: ""
+*hi.PageRegion A5/A5: ""
+*hi.PageRegion A6/A6: ""
+*hi.PageRegion B5/JIS B5: ""
+*hi.PageRegion B6/JIS B6: ""
+*hi.PageRegion Letter/पत्र: ""
+*hi.PageRegion Executive/एक्ज़ीक्यूटिव: ""
+*hi.PageRegion 16K/16K: ""
+*hi.PageRegion Legal/लीगल: ""
+
+*hi.Translation Graphics/विस्तृत सेटिंग्स: ""
+*hi.Translation ColorModel/Output Color: ""
+*hi.ColorModel Gray/Black: ""
+
+
+*hi.Translation DrvResolution/छवि गुणवत्ता: ""
+*hi.DrvResolution 600dpi/600DPI: ""
+*hi.DrvResolution 1200dpi/1200DPI: ""
+
+*hi.Translation DrvDuplex/দ্ड्यूप्लेक्स: ""
+*hi.DrvDuplex None/1 तरफा प्रिंटট: ""
+*hi.DrvDuplex DrvDuplexNoTumble/लंबे किनारे पर फ़्लिप करें: ""
+*hi.DrvDuplex DrvDuplexTumble/छोटे किनारे पर फ़्लिप करें: ""
+
+
+*hi.Translation StpBrightness/उज्ज्वलता: ""
+
+*hi.Translation TonerMode/टोनर बचत मोड: ""
+*hi.TonerMode 0/बंद: ""
+*hi.TonerMode 1/चालू: ""
+
+
+*hi.Translation ImageRotation/छवि रोटेशन: ""
+*hi.ImageRotation False/बंद: ""
+*hi.ImageRotation True/चालू: ""
+
+
+*hi.Translation ColorBalanceGroup/रंग संतुलन: ""
+*hi.Translation RIColorDensityBlackLow/न्यून घनत्व (K): ""
+*hi.RIColorDensityBlackLow 3/गहरा (+3): ""
+*hi.RIColorDensityBlackLow 2/गहरा (+2): ""
+*hi.RIColorDensityBlackLow 1/गहरा (+1): ""
+*hi.RIColorDensityBlackLow 0/सामान्य (0): ""
+*hi.RIColorDensityBlackLow -1/हल्का (-1): ""
+*hi.RIColorDensityBlackLow -2/हल्का (-2): ""
+*hi.RIColorDensityBlackLow -3/हल्का (-3): ""
+*hi.Translation RIColorDensityBlackMid/मध्यम घनत्व (K): ""
+*hi.RIColorDensityBlackMid 3/गहरा (+3): ""
+*hi.RIColorDensityBlackMid 2/गहरा (+2): ""
+*hi.RIColorDensityBlackMid 1/गहरा (+1): ""
+*hi.RIColorDensityBlackMid 0/सामान्य (0): ""
+*hi.RIColorDensityBlackMid -1/हल्का (-1): ""
+*hi.RIColorDensityBlackMid -2/हल्का (-2): ""
+*hi.RIColorDensityBlackMid -3/हल्का (-3): ""
+*hi.Translation RIColorDensityBlackHigh/उच्च घनत्व (K): ""
+*hi.RIColorDensityBlackHigh 3/गहरा (+3): ""
+*hi.RIColorDensityBlackHigh 2/गहरा (+2): ""
+*hi.RIColorDensityBlackHigh 1/गहरा (+1): ""
+*hi.RIColorDensityBlackHigh 0/सामान्य (0): ""
+*hi.RIColorDensityBlackHigh -1/हल्का (-1): ""
+*hi.RIColorDensityBlackHigh -2/हल्का (-2): ""
+*hi.RIColorDensityBlackHigh -3/हल्का (-3): ""
+
+*hi.Translation AdvancedMedia/काग़ज़ की संभाल: ""
+*hi.Translation Collate/कोलेट: ""
+*hi.Collate False/बंद: ""
+*hi.Collate True/चालू: ""
+
+*hi.Translation MediaType/काग़ज़ का प्रकार: ""
+*hi.MediaType Plain/सादा काग़ज़: ""
+*hi.MediaType PlainThick/मोटा काग़ज़: ""
+*hi.MediaType PlainThin/पतला काग़ज़: ""
+*hi.MediaType Label/लेबल: ""
+*hi.MediaType Recycled/रीसाइकल्ड काग़ज़: ""
+
+
+*hi.Translation PrinterFunction/प्रिंटर विशिष्ट विकल्प: ""
+*hi.Translation RIsaveBlankSheet/रिक्त पृष्ठ छोड़ दें: ""
+*hi.RIsaveBlankSheet False/बंद: ""
+*hi.RIsaveBlankSheet True/चालू: ""
+
+
+*% === Indonesian ===
+*id.Translation PageSize/Ukuran Media: ""
+*id.PageSize A4/A4: ""
+*id.PageSize A5/A5: ""
+*id.PageSize A6/A6: ""
+*id.PageSize B5/JIS B5: ""
+*id.PageSize B6/JIS B6: ""
+*id.PageSize Letter/Letter: ""
+*id.PageSize Executive/Executive: ""
+*id.PageSize 16K/16K: ""
+*id.PageSize Legal/Legal: ""
+
+
+*id.Translation PageRegion/Ukuran Media: ""
+*id.PageRegion A4/A4: ""
+*id.PageRegion A5/A5: ""
+*id.PageRegion A6/A6: ""
+*id.PageRegion B5/JIS B5: ""
+*id.PageRegion B6/JIS B6: ""
+*id.PageRegion Letter/Letter: ""
+*id.PageRegion Executive/Executive: ""
+*id.PageRegion 16K/16K: ""
+*id.PageRegion Legal/Legal: ""
+
+*id.Translation Graphics/Pengaturan Detail: ""
+*id.Translation ColorModel/Output Color: ""
+*id.ColorModel Gray/Black: ""
+
+
+*id.Translation DrvResolution/Kualitas Gambar: ""
+*id.DrvResolution 600dpi/600DPI: ""
+*id.DrvResolution 1200dpi/1200DPI: ""
+
+*id.Translation DrvDuplex/Dupleks: ""
+*id.DrvDuplex None/Cetak 1 Sisi: ""
+*id.DrvDuplex DrvDuplexNoTumble/Balikkan pada Tepi yang Panjang: ""
+*id.DrvDuplex DrvDuplexTumble/Balikkan pada Tepi yang Pendek: ""
+
+
+*id.Translation StpBrightness/Kecerahan: ""
+
+*id.Translation TonerMode/Mode Hemat Toner: ""
+*id.TonerMode 0/Mati: ""
+*id.TonerMode 1/Hidup: ""
+
+
+*id.Translation ImageRotation/Rotasi Gambar: ""
+*id.ImageRotation False/Mati: ""
+*id.ImageRotation True/Hidup: ""
+
+
+*id.Translation ColorBalanceGroup/Keseimbangan Warna: ""
+*id.Translation RIColorDensityBlackLow/Densitas Rendah (K): ""
+*id.RIColorDensityBlackLow 3/Lebih Gelap (+3): ""
+*id.RIColorDensityBlackLow 2/Lebih Gelap (+2): ""
+*id.RIColorDensityBlackLow 1/Lebih Gelap (+1): ""
+*id.RIColorDensityBlackLow 0/Normal (0): ""
+*id.RIColorDensityBlackLow -1/Lebih Terang (-1): ""
+*id.RIColorDensityBlackLow -2/Lebih Terang (-2): ""
+*id.RIColorDensityBlackLow -3/Lebih Terang (-3): ""
+*id.Translation RIColorDensityBlackMid/Densitas Sedang (K): ""
+*id.RIColorDensityBlackMid 3/Lebih Gelap (+3): ""
+*id.RIColorDensityBlackMid 2/Lebih Gelap (+2): ""
+*id.RIColorDensityBlackMid 1/Lebih Gelap (+1): ""
+*id.RIColorDensityBlackMid 0/Normal (0): ""
+*id.RIColorDensityBlackMid -1/Lebih Terang (-1): ""
+*id.RIColorDensityBlackMid -2/Lebih Terang (-2): ""
+*id.RIColorDensityBlackMid -3/Lebih Terang (-3): ""
+*id.Translation RIColorDensityBlackHigh/Densitas Tinggi (K): ""
+*id.RIColorDensityBlackHigh 3/Lebih Gelap (+3): ""
+*id.RIColorDensityBlackHigh 2/Lebih Gelap (+2): ""
+*id.RIColorDensityBlackHigh 1/Lebih Gelap (+1): ""
+*id.RIColorDensityBlackHigh 0/Normal (0): ""
+*id.RIColorDensityBlackHigh -1/Lebih Terang (-1): ""
+*id.RIColorDensityBlackHigh -2/Lebih Terang (-2): ""
+*id.RIColorDensityBlackHigh -3/Lebih Terang (-3): ""
+
+*id.Translation AdvancedMedia/Penanganan Kertas: ""
+*id.Translation Collate/Susun: ""
+*id.Collate False/Mati: ""
+*id.Collate True/Hidup: ""
+
+*id.Translation MediaType/Jenis Kertas: ""
+*id.MediaType Plain/Kertas Biasa: ""
+*id.MediaType PlainThick/Kertas Tebal: ""
+*id.MediaType PlainThin/Kertas Tipis: ""
+*id.MediaType Label/Label: ""
+*id.MediaType Recycled/Kertas Daur Ulang: ""
+
+
+*id.Translation PrinterFunction/Opsi Khusus Printer: ""
+*id.Translation RIsaveBlankSheet/Lewati Halaman Kosong: ""
+*id.RIsaveBlankSheet False/Mati: ""
+*id.RIsaveBlankSheet True/Hidup: ""
+
+
+*% === Thai ===
+*th.Translation PageSize/ขนาดของสื่อ: ""
+*th.PageSize A4/A4: ""
+*th.PageSize A5/A5: ""
+*th.PageSize A6/A6: ""
+*th.PageSize B5/JIS B5: ""
+*th.PageSize B6/JIS B6: ""
+*th.PageSize Letter/Letter: ""
+*th.PageSize Executive/Executive: ""
+*th.PageSize 16K/16K: ""
+*th.PageSize Legal/Legal: ""
+
+
+*th.Translation PageRegion/ขนาดของสื่อ: ""
+*th.PageRegion A4/A4: ""
+*th.PageRegion A5/A5: ""
+*th.PageRegion A6/A6: ""
+*th.PageRegion B5/JIS B5: ""
+*th.PageRegion B6/JIS B6: ""
+*th.PageRegion Letter/Letter: ""
+*th.PageRegion Executive/Executive: ""
+*th.PageRegion 16K/16K: ""
+*th.PageRegion Legal/Legal: ""
+
+*th.Translation Graphics/ตั้งค่าอื่นๆ: ""
+*th.Translation ColorModel/Output Color: ""
+*th.ColorModel Gray/Black: ""
+
+
+*th.Translation DrvResolution/คุณภาพของภาพ: ""
+*th.DrvResolution 600dpi/600DPI: ""
+*th.DrvResolution 1200dpi/1200DPI: ""
+
+*th.Translation DrvDuplex/พิมพ์สองด้าน: ""
+*th.DrvDuplex None/การพิมพ์แบบ 1 ด้าน: ""
+*th.DrvDuplex DrvDuplexNoTumble/กลับด้านตามแนวยาว: ""
+*th.DrvDuplex DrvDuplexTumble/กลับด้านตามแนวกว้าง: ""
+
+
+*th.Translation StpBrightness/ความสว่าง: ""
+
+*th.Translation TonerMode/โหมดประหยัดหมึกพิมพ์: ""
+*th.TonerMode 0/ปิ: ""
+*th.TonerMode 1/เปิด: ""
+
+
+*th.Translation ImageRotation/การหมุนภาพ: ""
+*th.ImageRotation False/ปิ: ""
+*th.ImageRotation True/เปิด: ""
+
+
+*th.Translation ColorBalanceGroup/สมดุลของสี: ""
+*th.Translation RIColorDensityBlackLow/ความเข้มต่ำ (K): ""
+*th.RIColorDensityBlackLow 3/เข้มขึ้น (+3): ""
+*th.RIColorDensityBlackLow 2/เข้มขึ้น (+2): ""
+*th.RIColorDensityBlackLow 1/เข้มขึ้น (+1): ""
+*th.RIColorDensityBlackLow 0/ปกติ (0): ""
+*th.RIColorDensityBlackLow -1/อ่อนลง (-1): ""
+*th.RIColorDensityBlackLow -2/อ่อนลง (-2): ""
+*th.RIColorDensityBlackLow -3/อ่อนลง (-3): ""
+*th.Translation RIColorDensityBlackMid/ความเข้มปานกลาง (K): ""
+*th.RIColorDensityBlackMid 3/เข้มขึ้น (+3): ""
+*th.RIColorDensityBlackMid 2/เข้มขึ้น (+2): ""
+*th.RIColorDensityBlackMid 1/เข้มขึ้น (+1): ""
+*th.RIColorDensityBlackMid 0/ปกติ (0): ""
+*th.RIColorDensityBlackMid -1/อ่อนลง (-1): ""
+*th.RIColorDensityBlackMid -2/อ่อนลง (-2): ""
+*th.RIColorDensityBlackMid -3/อ่อนลง (-3): ""
+*th.Translation RIColorDensityBlackHigh/ความเข้มสูง (K): ""
+*th.RIColorDensityBlackHigh 3/เข้มขึ้น (+3): ""
+*th.RIColorDensityBlackHigh 2/เข้มขึ้น (+2): ""
+*th.RIColorDensityBlackHigh 1/เข้มขึ้น (+1): ""
+*th.RIColorDensityBlackHigh 0/ปกติ (0): ""
+*th.RIColorDensityBlackHigh -1/อ่อนลง (-1): ""
+*th.RIColorDensityBlackHigh -2/อ่อนลง (-2): ""
+*th.RIColorDensityBlackHigh -3/อ่อนลง (-3): ""
+
+*th.Translation AdvancedMedia/จัดการกระดาษ: ""
+*th.Translation Collate/ทีละชุด: ""
+*th.Collate False/ปิ: ""
+*th.Collate True/เปิด: ""
+
+*th.Translation MediaType/ชนิดกระดาษ: ""
+*th.MediaType Plain/กระดาษธรรมดา: ""
+*th.MediaType PlainThick/กระดาษหนา: ""
+*th.MediaType PlainThin/กระดาษบาง: ""
+*th.MediaType Label/เลเบล: ""
+*th.MediaType Recycled/กระดาษรีไซเคิล: ""
+
+
+*th.Translation PrinterFunction/เฉพาะเครื่อง: ""
+*th.Translation RIsaveBlankSheet/ข้ามหน้าว่าง: ""
+*th.RIsaveBlankSheet False/ปิ: ""
+*th.RIsaveBlankSheet True/เปิด: ""
+
+
+*% === Urdu ===
+*ur.Translation PageSize/اوسط سایز: ""
+*ur.PageSize A4/A4: ""
+*ur.PageSize A5/A5: ""
+*ur.PageSize A6/A6: ""
+*ur.PageSize B5/JIS B5: ""
+*ur.PageSize B6/JIS B6: ""
+*ur.PageSize Letter/لیٹر: ""
+*ur.PageSize Executive/ایکزیکیوٹیو: ""
+*ur.PageSize 16K/16K: ""
+*ur.PageSize Legal/لیگل: ""
+
+
+*ur.Translation PageRegion/اوسط سایز: ""
+*ur.PageRegion A4/A4: ""
+*ur.PageRegion A5/A5: ""
+*ur.PageRegion A6/A6: ""
+*ur.PageRegion B5/JIS B5: ""
+*ur.PageRegion B6/JIS B6: ""
+*ur.PageRegion Letter/لیٹر: ""
+*ur.PageRegion Executive/ایکزیکیوٹیو: ""
+*ur.PageRegion 16K/16K: ""
+*ur.PageRegion Legal/لیگل: ""
+
+*ur.Translation Graphics/مفصل سیٹنگز: ""
+*ur.Translation ColorModel/Output Color: ""
+*ur.ColorModel Gray/Black: ""
+
+
+*ur.Translation DrvResolution/امیج کوالٹی: ""
+*ur.DrvResolution 600dpi/600DPI: ""
+*ur.DrvResolution 1200dpi/1200DPI: ""
+
+*ur.Translation DrvDuplex/ڈپلیکس: ""
+*ur.DrvDuplex None/1 طرف پرنٹ: ""
+*ur.DrvDuplex DrvDuplexNoTumble/لمبے کنارے پر الٹیں: ""
+*ur.DrvDuplex DrvDuplexTumble/مختصر کنارے پر الٹیں: ""
+
+
+*ur.Translation StpBrightness/اجلاپن: ""
+
+*ur.Translation TonerMode/ٹونر محفوظ موڈ: ""
+*ur.TonerMode 0/آف: ""
+*ur.TonerMode 1/پر: ""
+
+
+*ur.Translation ImageRotation/امیج گھمانا: ""
+*ur.ImageRotation False/آف: ""
+*ur.ImageRotation True/پر: ""
+
+
+*ur.Translation ColorBalanceGroup/رنگ کا توازن: ""
+*ur.Translation RIColorDensityBlackLow/(K) کم کثافت: ""
+*ur.RIColorDensityBlackLow 3/(+تاریک تر (3: ""
+*ur.RIColorDensityBlackLow 2/(+تاریک تر (2: ""
+*ur.RIColorDensityBlackLow 1/(+تاریک تر (1: ""
+*ur.RIColorDensityBlackLow 0/(نارمل (0: ""
+*ur.RIColorDensityBlackLow -1/(-ہلکا تر (1: ""
+*ur.RIColorDensityBlackLow -2/(-ہلکا تر (2: ""
+*ur.RIColorDensityBlackLow -3/(-ہلکا تر (3: ""
+*ur.Translation RIColorDensityBlackMid/(K) اوسط کثافت: ""
+*ur.RIColorDensityBlackMid 3/(+تاریک تر (3: ""
+*ur.RIColorDensityBlackMid 2/(+تاریک تر (2: ""
+*ur.RIColorDensityBlackMid 1/(+تاریک تر (1: ""
+*ur.RIColorDensityBlackMid 0/(نارمل (0: ""
+*ur.RIColorDensityBlackMid -1/(-ہلکا تر (1: ""
+*ur.RIColorDensityBlackMid -2/(-ہلکا تر (2: ""
+*ur.RIColorDensityBlackMid -3/(-ہلکا تر (3: ""
+*ur.Translation RIColorDensityBlackHigh/(K) زیادہ کثافت: ""
+*ur.RIColorDensityBlackHigh 3/(+تاریک تر (3: ""
+*ur.RIColorDensityBlackHigh 2/(+تاریک تر (2: ""
+*ur.RIColorDensityBlackHigh 1/(+تاریک تر (1: ""
+*ur.RIColorDensityBlackHigh 0/(نارمل (0: ""
+*ur.RIColorDensityBlackHigh -1/(-ہلکا تر (1: ""
+*ur.RIColorDensityBlackHigh -2/(-ہلکا تر (2: ""
+*ur.RIColorDensityBlackHigh -3/(-ہلکا تر (3: ""
+
+*ur.Translation AdvancedMedia/پیپر ہنڈلنگ: ""
+*ur.Translation Collate/موازنہ: ""
+*ur.Collate False/آف: ""
+*ur.Collate True/پر: ""
+
+*ur.Translation MediaType/پیپر کی نوع: ""
+*ur.MediaType Plain/پلین پیپر: ""
+*ur.MediaType PlainThick/موٹا پیپر: ""
+*ur.MediaType PlainThin/پتلا پیپر: ""
+*ur.MediaType Label/لیبل: ""
+*ur.MediaType Recycled/ریسائیکلڈ پیپر: ""
+
+
+*ur.Translation PrinterFunction/پرنٹر کے لیے مختص اخیارات: ""
+*ur.Translation RIsaveBlankSheet/خالی صفحات چھوڑ دیں: ""
+*ur.RIsaveBlankSheet False/آف: ""
+*ur.RIsaveBlankSheet True/پر: ""
+
+
+*% === Vietnamese ===
+*vi.Translation PageSize/Kích thước trung bình: ""
+*vi.PageSize A4/A4: ""
+*vi.PageSize A5/A5: ""
+*vi.PageSize A6/A6: ""
+*vi.PageSize B5/JIS B5: ""
+*vi.PageSize B6/JIS B6: ""
+*vi.PageSize Letter/Letter: ""
+*vi.PageSize Executive/Executive: ""
+*vi.PageSize 16K/16K: ""
+*vi.PageSize Legal/Legal: ""
+
+
+*vi.Translation PageRegion/Kích thước trung bình: ""
+*vi.PageRegion A4/A4: ""
+*vi.PageRegion A5/A5: ""
+*vi.PageRegion A6/A6: ""
+*vi.PageRegion B5/JIS B5: ""
+*vi.PageRegion B6/JIS B6: ""
+*vi.PageRegion Letter/Letter: ""
+*vi.PageRegion Executive/Executive: ""
+*vi.PageRegion 16K/16K: ""
+*vi.PageRegion Legal/Legal: ""
+
+*vi.Translation Graphics/Cài đặt chi tiết: ""
+*vi.Translation ColorModel/Output Color: ""
+*vi.ColorModel Gray/Black: ""
+
+
+*vi.Translation DrvResolution/Chất lượng ảnh: ""
+*vi.DrvResolution 600dpi/600DPI: ""
+*vi.DrvResolution 1200dpi/1200DPI: ""
+
+*vi.Translation DrvDuplex/In hai mặt: ""
+*vi.DrvDuplex None/In 1 mặt: ""
+*vi.DrvDuplex DrvDuplexNoTumble/Lật theo lề dài: ""
+*vi.DrvDuplex DrvDuplexTumble/Lật theo lề ngắn: ""
+
+
+*vi.Translation StpBrightness/Độ sáng: ""
+
+*vi.Translation TonerMode/Chế độ tiết kiệm mực in: ""
+*vi.TonerMode 0/Tắt: ""
+*vi.TonerMode 1/Bật: ""
+
+
+*vi.Translation ImageRotation/Xoay ảnh: ""
+*vi.ImageRotation False/Tắt: ""
+*vi.ImageRotation True/Bật: ""
+
+
+*vi.Translation ColorBalanceGroup/Cân bằng màu sắc: ""
+*vi.Translation RIColorDensityBlackLow/Mật độ thấp (K): ""
+*vi.RIColorDensityBlackLow 3/Đậm hơn (+3): ""
+*vi.RIColorDensityBlackLow 2/Đậm hơn (+2): ""
+*vi.RIColorDensityBlackLow 1/Đậm hơn (+1): ""
+*vi.RIColorDensityBlackLow 0/Thông thường (0): ""
+*vi.RIColorDensityBlackLow -1/Nhạt hơn (-1): ""
+*vi.RIColorDensityBlackLow -2/Nhạt hơn (-2): ""
+*vi.RIColorDensityBlackLow -3/Nhạt hơn (-3): ""
+*vi.Translation RIColorDensityBlackMid/Mật độ trung bình (K): ""
+*vi.RIColorDensityBlackMid 3/Đậm hơn (+3): ""
+*vi.RIColorDensityBlackMid 2/Đậm hơn (+2): ""
+*vi.RIColorDensityBlackMid 1/Đậm hơn (+1): ""
+*vi.RIColorDensityBlackMid 0/Thông thường (0): ""
+*vi.RIColorDensityBlackMid -1/Nhạt hơn (-1): ""
+*vi.RIColorDensityBlackMid -2/Nhạt hơn (-2): ""
+*vi.RIColorDensityBlackMid -3/Nhạt hơn (-3): ""
+*vi.Translation RIColorDensityBlackHigh/Mật độ cao (K): ""
+*vi.RIColorDensityBlackHigh 3/Đậm hơn (+3): ""
+*vi.RIColorDensityBlackHigh 2/Đậm hơn (+2): ""
+*vi.RIColorDensityBlackHigh 1/Đậm hơn (+1): ""
+*vi.RIColorDensityBlackHigh 0/Thông thường (0): ""
+*vi.RIColorDensityBlackHigh -1/Nhạt hơn (-1): ""
+*vi.RIColorDensityBlackHigh -2/Nhạt hơn (-2): ""
+*vi.RIColorDensityBlackHigh -3/Nhạt hơn (-3): ""
+
+*vi.Translation AdvancedMedia/Xử lý giấy: ""
+*vi.Translation Collate/Thứ tự: ""
+*vi.Collate False/Tắt: ""
+*vi.Collate True/Bật: ""
+
+*vi.Translation MediaType/Loại giấy: ""
+*vi.MediaType Plain/Giấy trắng: ""
+*vi.MediaType PlainThick/Giấy dày: ""
+*vi.MediaType PlainThin/Giấy mỏng: ""
+*vi.MediaType Label/Nhãn: ""
+*vi.MediaType Recycled/Giấy tái chế: ""
+
+
+*vi.Translation PrinterFunction/Tùy chọn cụ thể của máy in: ""
+*vi.Translation RIsaveBlankSheet/Bỏ qua trang trắng: ""
+*vi.RIsaveBlankSheet False/Tắt: ""
+*vi.RIsaveBlankSheet True/Bật: ""

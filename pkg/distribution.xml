@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<installer-gui-script minSpecVersion="2">
+    <title>RICOH SP 150 / SP 150w Native Driver (arm64 / x86_64)</title>
+    <organization>org.openprinting.ricoh-sp150</organization>
+    <domains enable_localSystem="true" enable_currentUserHome="false" enable_anywhere="false"/>
+    <options customize="never" require-scripts="false" hostArchitectures="arm64,x86_64"/>
+    <volume-check>
+        <allowed-os-versions>
+            <os-version min="11.0"/>
+        </allowed-os-versions>
+    </volume-check>
+    <choices-outline>
+        <line choice="default"/>
+    </choices-outline>
+    <choice id="default" title="RICOH SP 150 / SP 150w Native CUPS Driver">
+        <pkg-ref id="org.openprinting.ricoh-sp150.driver"/>
+    </choice>
+    <pkg-ref id="org.openprinting.ricoh-sp150.driver" version="2.0.0" auth="root">#component.pkg</pkg-ref>
+</installer-gui-script>

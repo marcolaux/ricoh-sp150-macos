@@ -1,0 +1,35 @@
+name: Build & Verify macOS Driver
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build universal (arm64 + x86_64) CUPS filter
+        run: |
+          make
+          lipo -info build/rastertoricoh150
+          otool -L build/rastertoricoh150
+
+      - name: Validate PPDs with cupstestppd
+        run: |
+          cupstestppd -I filters "ppd/RICOH SP 150.ppd" "ppd/RICOH SP 150w.ppd"
+
+      - name: Run protocol & JBIG1 verification suite
+        run: make test
+
+      - name: Build macOS installer package
+        run: make pkg
+
+      - name: Upload installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: RICOH-SP-150-Native-arm64-pkg
+          path: dist/RICOH-SP-150-Native-arm64.pkg
